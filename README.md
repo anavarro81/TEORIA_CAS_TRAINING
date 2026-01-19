@@ -9,3 +9,4 @@
 | ---------------------------------------- | -------------------------------------------- |
 | [Clase_1_1](./teoria/clase1/clase1_1.md) | Preparativos                                 |
 | [Clase_1_2](./teoria/clase1/clase1_2.md) | Primeros pasos en HTML5                      |
+| [Clase_2_1](./teoria/clase2/clase2_1.md) | Formularios y Web semántica HTML5                                 |
