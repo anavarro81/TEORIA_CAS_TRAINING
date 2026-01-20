@@ -507,4 +507,4 @@ El resultado final debe ser:
 
 ![img](../../assets/clase1/Ejercicio3_HTML.png)
 
-[ARBOL_DOM](https://aprende-web.net/progra/dom/dom_1.php)
+[ARBOL_DOM](https://www.aprenderaprogramar.com/index.php?option=com_content&view=article&id=801:dom-o-document-object-model-javascript-ique-es-para-que-sirve-w3c-nodos-child-ejemplos-cu01123e&catid=78&Itemid=206)
