@@ -1,4 +1,4 @@
-[DISCORD](https://discord.gg/DVakhq2E)
+[DISCORD](https://discord.gg/rzEepvAr)
 
 
 # Teoría y Recursos
