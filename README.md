@@ -1,5 +1,7 @@
+
 [DISCORD](https://discord.gg/rzEepvAr)
 
+[CLASSROOM](https://classroom.google.com/c/ODQxMjgwMTI3NjYy?cjc=n2gph6oh)
 
 # Teoría y Recursos
 
