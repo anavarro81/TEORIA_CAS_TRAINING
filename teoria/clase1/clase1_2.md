@@ -280,7 +280,7 @@ Las etiquetas que se usan en este caso son **ul** y **li**.
 
 ### De definición
 
-Las etiquetas que se usan en este caso son **dl**, **dt y **dd\*\*.
+Las etiquetas que se usan en este caso son **dl**, **dt** y **dd**.
 
 1. dl -> Lista
 2. dt -> Término a definir
