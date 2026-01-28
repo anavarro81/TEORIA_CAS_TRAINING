@@ -1,6 +1,7 @@
 
 [DISCORD](https://discord.gg/rzEepvAr)
 
+
 [CLASSROOM](https://classroom.google.com/c/ODQxMjgwMTI3NjYy?cjc=n2gph6oh)
 
 # Teoría y Recursos
@@ -13,4 +14,15 @@
 | [Clase_1_2](./teoria/clase1/clase1_2.md) | Primeros pasos en HTML5                      |
 | [Clase_2_1](./teoria/clase2/clase2_1.md) | Formularios y Web semántica HTML5                                 |
 | [Clase_2_2](./teoria/clase2/clase2_2.md) | Ejercicio listas resuelto y herramientas DOM                                 |
-| [Clase_3_1](./teoria/clase3/clase3_1.md) | rutas y enlaces                                 |
+| [Clase_3_1](./teoria/clase3/clase3_1.md) | Rutas y enlaces                                 |
+
+
+## HTML
+
+| Teoría                                   | Contenido                                    |
+| ---------------------------------------- | -------------------------------------------- |
+| [Clase_4_1](./teoria/clase4/clase4_1.md) | Introducción CSS                                 |
+| [Clase_4_2](./teoria/clase4/clase4_2.md) | Selectores Básicos, Combinados y Ejemplos               |
+| [Clase_4_3](./teoria/clase4/clase4_3.md) | Selectores Avanzados, Herencia y Colisiones                                 |
+
+
