@@ -339,3 +339,19 @@ Ejemplo:
 ```
 
 [MÁS_RECURSOS](https://www.w3schools.com/css/)
+
+## Ejercicio
+
+Teniendo esto dentro del body de mi página: 
+
+    <p>hola</p>
+    <p class="segundo">adios</p>
+    <p class="tercero">saludos</p>
+    <p>Otro párrafo</p>
+    <a href="#">prueba enlace</a> 
+
+Aplicar los siguientes estilos: 
+
+1. Poner un color de texto a todos los párrafos, especificando el nombre de color
+2. Poner un color de texto al párrafo con clase segundo especificando el nombre de color
+3. Poner un color de texto al párrafo con clase tercero especificando el nombre de color
