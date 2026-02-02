@@ -24,5 +24,7 @@
 | [Clase_4_1](./teoria/clase4/clase4_1.md) | Introducción CSS                                 |
 | [Clase_4_2](./teoria/clase4/clase4_2.md) | Selectores Básicos, Combinados y Ejemplos               |
 | [Clase_4_3](./teoria/clase4/clase4_3.md) | Selectores Avanzados, Herencia y Colisiones                                 |
+| [Ejercicio](./teoria/clase4/ejercicio-web-personal.md) | Proyecto entregable Módulo 1                                 |
+
 
 
