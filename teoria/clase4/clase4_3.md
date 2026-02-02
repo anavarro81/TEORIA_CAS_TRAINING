@@ -118,7 +118,23 @@ Veamos un ejemplo:
     </html>
 
 ```
+## Hermanos general
+El selector de hermanos general se emplea para seleccionar elementos que en el código HTML de la página que son hermanos en el árbol. Su sintaxis emplea el signo ~ para separar los dos elementos:
 
+```
+    h1 ~ p { color: red; }
+```
+
+```
+<div class="contenedor">
+  <h1>Título Principal</h1>
+  <p>Este párrafo no cambiará.</p>
+  <p>Este párrafo cambiará a rojo.</p>
+  <div>Elemento intermedio</div>
+  <p>Este párrafo también cambiará a rojo.</p>
+</div>
+
+```
 ## De atributos
 
 El último tipo de selectores avanzados lo forman los selectores de atributos, que permiten seleccionar elementos HTML en función de sus atributos y/o valores de esos atributos.
