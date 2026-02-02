@@ -399,4 +399,3 @@ Debemos obtener un aspecto como el de la siguiente imagen:
 
 
 
-[PROYECTO](./ejercicio-web-personal.md)
