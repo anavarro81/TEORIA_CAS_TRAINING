@@ -17,7 +17,7 @@
 | [Clase_3_1](./teoria/clase3/clase3_1.md) | Rutas y enlaces                                 |
 
 
-## HTML
+## CSS
 
 | Teoría                                   | Contenido                                    |
 | ---------------------------------------- | -------------------------------------------- |
@@ -25,6 +25,7 @@
 | [Clase_4_2](./teoria/clase4/clase4_2.md) | Selectores Básicos, Combinados y Ejemplos               |
 | [Clase_4_3](./teoria/clase4/clase4_3.md) | Selectores Avanzados, Herencia y Colisiones                                 |
 | [Ejercicio](./teoria/clase4/ejercicio-web-personal.md) | Proyecto entregable Módulo 1                                 |
-
-
+| [Clase_5_1](./teoria/clase5/clase5_1.md) |Unidades de medida                                 |
+| [Clase_5_2](./teoria/clase5/clase5_2.md) | Modelo de Cajas               |
+| [Clase_5_3](./teoria/clase5/clase5_3.md) | Pseudoclases y Pseudoelementos                                 |
 
