@@ -110,7 +110,7 @@ main article.blog-post:nth-child(3) > p{
 La pseudoclase nth-child(n) nos permite seleccionar un item en concreto que nosotros le indicamos.
 
 
-4. ¿Qué selector usarías para aplicar estilos al botón de envío (<button class="submit-button">) solo cuando el formulario (<form>) tenga el atributo id igual a "contact-form" y el botón esté siendo presionado (pseudo-clase :active)?
+4. ¿Qué selector usarías para aplicar estilos al botón de envío (button class="submit-button") solo cuando el formulario (form) tenga el atributo id igual a "contact-form" y el botón esté siendo presionado (pseudo-clase :active)?
 
 ```css
 #contact-form button.submit-button:active {
