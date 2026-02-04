@@ -29,4 +29,8 @@
 | [Clase_5_2](./teoria/clase5/clase5_2.md) | Modelo de Cajas               |
 | [Clase_5_3](./teoria/clase5/clase5_3.md) | Pseudoclases y Pseudoelementos                                 |
 | [Clase_5_4](./teoria/clase5/clase5_4.md) | Ejercicio resuelto                                 |
+| [Clase_6_1](./teoria/clase6/clase6_1.md) | display block y display inline, margin, padding, border |
+
+
+
 

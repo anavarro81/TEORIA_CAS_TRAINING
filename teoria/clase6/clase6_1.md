@@ -240,7 +240,7 @@ Aquí es donde se ve la diferencia interesante:
 
 ## Ejercicio
 
-1. Crea tres divs block una debajo de otra con:
+1. Crea tres divs block uno debajo de otro con:
 
 - Fondo distinto.
 
