@@ -92,7 +92,7 @@ main .blog-post:not(.featured):first-of-type{
 
 La pseudoclase :not es útil para ignorar selectores (ideal para este ejercicio) y la pseudoclase :first-of-type selecciona el primer tipo de etiqueta que necesitamos.
 
-2. ¿Qué selector usarías para aplicar estilos únicamente al último elemento <li> dentro de la lista de categorías (<ul class="categories">) que esté dentro del <aside>?
+2. ¿Qué selector usarías para aplicar estilos únicamente al último elemento li dentro de la lista de categorías (ul class="categories") que esté dentro del aside?
 
 ```css
 .sidebar ul.categories li:last-child{
