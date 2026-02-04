@@ -121,7 +121,7 @@ La pseudoclase nth-child(n) nos permite seleccionar un item en concreto que noso
 
 La psudoclase active solo nos sirve para hacer un cambio de esta de un elemento.
 
-5. ¿Cómo seleccionarías el primer carácter de cada párrafo (<p>) dentro del <main> para aplicarle un estilo especial (por ejemplo, cambiar su color o tamaño)?
+5. ¿Cómo seleccionarías el primer carácter de cada párrafo (p) dentro del main para aplicarle un estilo especial (por ejemplo, cambiar su color o tamaño)?
 
 ```css
 main .blog-post > p::first-letter {
