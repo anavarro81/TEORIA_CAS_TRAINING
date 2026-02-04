@@ -99,7 +99,7 @@ La pseudoclase :not es útil para ignorar selectores (ideal para este ejercicio)
   background-color: red;
 }
 ```
-3. ¿Cómo seleccionarías todos los elementos <p> que sean hijos directos de un <article> con la clase blog-post, pero solo si ese <article> es el tercer hijo de su contenedor padre?
+3. ¿Cómo seleccionarías todos los elementos p que sean hijos directos de un article con la clase blog-post, pero solo si ese article es el tercer hijo de su contenedor padre?
 
 ```css
 main article.blog-post:nth-child(3) > p{
