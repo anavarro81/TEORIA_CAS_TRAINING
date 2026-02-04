@@ -28,4 +28,5 @@
 | [Clase_5_1](./teoria/clase5/clase5_1.md) |Unidades de medida                                 |
 | [Clase_5_2](./teoria/clase5/clase5_2.md) | Modelo de Cajas               |
 | [Clase_5_3](./teoria/clase5/clase5_3.md) | Pseudoclases y Pseudoelementos                                 |
+| [Clase_5_4](./teoria/clase5/clase5_4.md) | Ejercicio resuelto                                 |
 
