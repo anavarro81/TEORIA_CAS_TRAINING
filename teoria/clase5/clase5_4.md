@@ -84,7 +84,7 @@ A partir del HTML siguiente:
 
 1. Seleccion el primer article dentro del main que tenga la clase blog-post, pero solo si no tiene la clase featured y ponle color al texto (a tu elección).
 
-```
+```css
 main .blog-post:not(.featured):first-of-type{
   border: 1px solid;
 }
@@ -94,13 +94,14 @@ La pseudoclase :not es útil para ignorar selectores (ideal para este ejercicio)
 
 2. ¿Qué selector usarías para aplicar estilos únicamente al último elemento <li> dentro de la lista de categorías (<ul class="categories">) que esté dentro del <aside>?
 
-```
+```css
 .sidebar ul.categories li:last-child{
   background-color: red;
 }
 ```
 3. ¿Cómo seleccionarías todos los elementos <p> que sean hijos directos de un <article> con la clase blog-post, pero solo si ese <article> es el tercer hijo de su contenedor padre?
-```
+
+```css
 main article.blog-post:nth-child(3) > p{
   border: 1px solid yellow;
 }
@@ -111,7 +112,7 @@ La pseudoclase nth-child(n) nos permite seleccionar un item en concreto que noso
 
 4. ¿Qué selector usarías para aplicar estilos al botón de envío (<button class="submit-button">) solo cuando el formulario (<form>) tenga el atributo id igual a "contact-form" y el botón esté siendo presionado (pseudo-clase :active)?
 
-```
+```css
 #contact-form button.submit-button:active {
   background-color: red;
 }
@@ -122,7 +123,7 @@ La psudoclase active solo nos sirve para hacer un cambio de esta de un elemento.
 
 5. ¿Cómo seleccionarías el primer carácter de cada párrafo (<p>) dentro del <main> para aplicarle un estilo especial (por ejemplo, cambiar su color o tamaño)?
 
-```
+```css
 main .blog-post > p::first-letter {
   font-size: 2rem;
 }
