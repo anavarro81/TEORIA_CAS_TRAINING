@@ -20,7 +20,7 @@
 
 ```
 
-**Explicación paso a paso: **
+**Explicación paso a paso:**
 1. Cada .caja es un bloque: se coloca una debajo de la otra.
 
 2. Ocupan todo el ancho disponible del contenedor (por defecto, el body).
