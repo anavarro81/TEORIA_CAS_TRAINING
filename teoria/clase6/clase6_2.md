@@ -105,8 +105,8 @@ body { font-family: Arial, sans-serif; padding:20px; }
 
 ### Ejercicio
 
-Realiza el HTML y el CSS para que la web se vea lo más parecido posible a esto: 
+Realiza el HTML y el CSS para que la web se vea lo más parecido posible a esto (la exactitud de colores no es importante, en este ejercicio lo que queremos es posicionar): 
 
 ![img](../../assets/clase6/Ejercicio_posicionamiento.webp)
 
-**AYUDA: para poner el borde con la línea punteada se usa "dashed"**
+**AYUDA: Para poner el borde con la línea punteada se usa "dashed" y para poner texto en el centro se usa text-align: center;**
