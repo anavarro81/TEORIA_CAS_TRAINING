@@ -102,3 +102,9 @@ body { font-family: Arial, sans-serif; padding:20px; }
 **Riesgo:** usar absolute/fixed para todo el layout rompe la adaptabilidad; usa estas propiedades solo para elementos puntuales.
 
 [EJEMPLOS](https://developer.mozilla.org/es/docs/Web/CSS/Reference/Properties/position)
+
+### Ejercicio
+
+Realiza el HTML y el CSS para que la web se vea lo más parecido posible a esto: 
+
+![img](../../assets/clase6/Ejercicio_posicionamiento.webp)
