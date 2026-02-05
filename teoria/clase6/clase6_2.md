@@ -108,3 +108,5 @@ body { font-family: Arial, sans-serif; padding:20px; }
 Realiza el HTML y el CSS para que la web se vea lo más parecido posible a esto: 
 
 ![img](../../assets/clase6/Ejercicio_posicionamiento.webp)
+
+**AYUDA: para poner el borde con la línea punteada se usa "dashed"**
