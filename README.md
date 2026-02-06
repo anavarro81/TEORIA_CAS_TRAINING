@@ -30,7 +30,7 @@
 | [Clase_5_3](./teoria/clase5/clase5_3.md) | Pseudoclases y Pseudoelementos                                 |
 | [Clase_5_4](./teoria/clase5/clase5_4.md) | Ejercicio resuelto                                 |
 | [Clase_6_1](./teoria/clase6/clase6_1.md) | display block y display inline, margin, padding, border |
-| [Clase_6_2](./teoria/clase6/clase6_2.md) | emmet |
+| [Clase_6_2](./teoria/clase6/clase6_2.md) | Emmet |
 | [Clase_6_3](./teoria/clase6/clase6_3.md) | position |
 
 
