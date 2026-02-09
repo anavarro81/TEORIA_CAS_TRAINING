@@ -32,6 +32,7 @@
 | [Clase_6_1](./teoria/clase6/clase6_1.md) | display block y display inline, margin, padding, border |
 | [Clase_6_2](./teoria/clase6/clase6_2.md) | Emmet |
 | [Clase_6_3](./teoria/clase6/clase6_3.md) | position |
+| [Clase_6_4](./teoria/clase6/clase6_4.md) | Ejercicio posicionamiento resuelto |
 
 
 
