@@ -101,5 +101,3 @@ Dentro de ese contexto, los hijos no pueden sobrepasar a elementos de otros cont
 ```
 
 Aunque el hijo tiene z-index 9999, no puede superar a .caja porque está dentro del contexto creado por .padre.
-
-Este ejemplo suele ser un “¡ah, ahora lo entiendo!” para los alumnos.
