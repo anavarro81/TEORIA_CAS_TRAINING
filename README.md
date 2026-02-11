@@ -33,6 +33,8 @@
 | [Clase_6_2](./teoria/clase6/clase6_2.md) | Emmet |
 | [Clase_6_3](./teoria/clase6/clase6_3.md) | position |
 | [Clase_6_4](./teoria/clase6/clase6_4.md) | Ejercicio posicionamiento resuelto |
+| [Clase_7_1](./teoria/clase7/clase7_1.md) | float |
+| [Clase_7_2](./teoria/clase7/clase7_2.md) | z-index |
 
 
 

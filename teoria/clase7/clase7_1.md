@@ -117,8 +117,8 @@ Añadimos un pseudo-elemento ::after al contenedor, que se coloca después de lo
 Ese pseudo-elemento "fuerza" al contenedor a tener altura.
 
 ### Cuándo se usa hoy
-Para que el texto rodee imágenes (uso clásico).
+- Para que el texto rodee imágenes (uso clásico).
 
-Para entender layouts antiguos.
+- Para entender layouts antiguos.
 
-No se usa para maquetar layouts modernos (Flexbox y Grid lo sustituyen).
+- No se usa para maquetar layouts modernos (Flexbox y Grid lo sustituyen).
