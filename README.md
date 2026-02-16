@@ -36,8 +36,8 @@
 | [Clase_7_1](./teoria/clase7/clase7_1.md) | float |
 | [Clase_7_2](./teoria/clase7/clase7_2.md) | z-index |
 | [Clase_7_3](./teoria/clase7/clase7_3.md) | Una solución ejercicio de los colores |
-| [Clase_8_1](./teoria/clase8/clase8_1.md) | float |
-| [Clase_8_2](./teoria/clase8/clase8_2.md) | z-index |
+| [Clase_8_1](./teoria/clase8/clase8_1.md) | Flexbox |
+| [Clase_8_2](./teoria/clase8/clase8_2.md) | Grid |
 
 
 
