@@ -134,7 +134,7 @@ El **eje transversal** (cross axis) es el eje que corre perpendicular a la direc
 ```css
 #padre{
     display: flex;
-    flex-direction: wrap;
+    flex-wrap: wrap;
 }
 ```
 
@@ -143,7 +143,7 @@ El **eje transversal** (cross axis) es el eje que corre perpendicular a la direc
 ```css
 #padre{
     display: flex;
-    flex-direction: nowrap;
+    flex-wrap: nowrap;
 }
 ```
 
@@ -152,7 +152,7 @@ El **eje transversal** (cross axis) es el eje que corre perpendicular a la direc
 ```css
 #padre{
     display: flex;
-    flex-direction: wrap-reverse;
+    flex-wrap: wrap-reverse;
 }
 ```
 * * *
