@@ -194,7 +194,7 @@ Columna: ***grid-column: 3 / span 2***
 * * *
 
 ### Ejercicios
-**1.** Recrear la imagen de Piet Mendrean utilizando grid. [Link a la Imagen](https://i.pinimg.com/736x/c0/f5/de/c0f5de558ffbd9a4ca4617264472d0f3.jpg)
+**1.** Recrear la imagen de Pieter Mondrian utilizando grid. [Link a la Imagen](https://i.pinimg.com/736x/c0/f5/de/c0f5de558ffbd9a4ca4617264472d0f3.jpg)
 **2.** Los huecos en blanco están vacios, es decir, no son divs de color blanco.
 **3.** Las aristas que se ven en negro, no hay que pintarlas.
 
