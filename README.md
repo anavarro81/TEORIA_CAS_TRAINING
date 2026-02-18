@@ -39,5 +39,15 @@
 | [Clase_8_1](./teoria/clase8/clase8_1.md) | Flexbox |
 | [Clase_8_2](./teoria/clase8/clase8_2.md) | Grid |
 
+## Fundamentos de programación - JavaScript
+
+| Teoría                                      | Contenido                                   |
+| ------------------------------------------- | ------------------------------------------- |
+| [Clase_9_1](./teoria/clase9/clase9_1.md)    | Introducción a la programación              |
+| [Clase_9_2](./teoria/clase9/clase9_2.md)    | Comentarios y conversiones de tipos simples |
+| [Clase_9_3](./teoria/clase9/clase9_3.md)    | Operadores Básicos en JavaScript            |
+| [Clase_9_4](./teoria/clase9/clase9_4.md)    | Estructuras de control de flujo             |
+| [Clase_9_5](./teoria/clase9/clase9_5.md)    | Ejercicios                                  |
+
 
 
