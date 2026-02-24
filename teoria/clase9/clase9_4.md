@@ -36,7 +36,7 @@ Ejemplo 1:
 ```JavaScript
 //Comprobar si el usuario acierta el 9
 const n = 9;
-var n2 = prompt("Inserta un número");
+let n2 = prompt("Inserta un número");
 if (n == n2) {
   alert("Has acertado el número");
 } else {
@@ -51,7 +51,7 @@ Ejemplo 2:
 ```JavaScript
 //Comprobar si el usuario acierta el 9 y si lo hace, si el 9 es múltiplo de 3
 const n = 9;
-var n2 = prompt("Inserta un número");
+let n2 = prompt("Inserta un número");
 if (n == n2) {
   alert("Has acertado el número");
   if (n % 3 == 0) {
@@ -67,7 +67,7 @@ Ejemplo 3:
 ```JavaScript
 //Comprobar si el usuario acierta el 9 y si el 9 es multiplo de 3 (a la vez)
 const n = 9;
-var n2 = prompt("Inserta un número");
+let n2 = prompt("Inserta un número");
 if (n == n2 && n % 3 == 0) {
   alert("Has acertado el número y es multiplo de 3");
 } else {
@@ -80,7 +80,7 @@ Ejemplo 4:
 ```JavaScript
 //Comprobar si el usuario acierta el 9 y si no lo acierta, si el número insertado es múltiplo de 3
 const n = 9;
-var n2 = prompt("Inserta un número");
+let n2 = prompt("Inserta un número");
 if (n == n2) {
   alert("Has acertado el número");
 } else {
@@ -131,7 +131,7 @@ Partes que componen al switch:
 Ejemplo:
 
 ```JavaScript
-var foo = 0;
+let foo = 0;
 switch (foo) {
   case -1:
     console.log("1 negativo");
@@ -155,7 +155,7 @@ switch (foo) {
 ## Bucles
 
 Los bucles son estructuras de repetición que permiten ejecutar código más de una vez.
-Disponemos de 3 bucles en JavaScript, de manera básica (hay variantes algo más complejas de estos, pero las veremos más adelante)
+Disponemos de 3 bucles en JavaScript, de manera básica (hay letiantes algo más complejas de estos, pero las veremos más adelante)
 
 ## For
 
@@ -176,7 +176,7 @@ Veamos la estructura de la cabecera o signatura:
 
 2. condición/hasta -> Controla que la variable que lo controla tenga el valor que le indica que se para el bucle
 
-3. incremento/decremento/de cuanto en cuanto -> Depende de si vamos contando hacia adelante o hacia atrás, es la parte del bucle que modifica el valor a la varible que lo controla
+3. incremento/decremento/de cuanto en cuanto -> Depende de si vamos contando hacia adelante o hacia atrás, es la parte del bucle que modifica el valor a la letible que lo controla
 
 Ejemplos:
 
@@ -216,7 +216,7 @@ Sintaxis:
 Ejemplo:
 
 ```JavaScript
-var n = 9;
+let n = 9;
 while (n > 3) {
   console.log(n);
   n--; //n = n -1
@@ -243,7 +243,7 @@ Sintaxis:
 Ejemplo:
 
 ```JavaScript
-var n = 9;
+let n = 9;
 do {
   console.log(n);
   n--; //n = n -1

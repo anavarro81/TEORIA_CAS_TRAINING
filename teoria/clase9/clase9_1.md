@@ -42,7 +42,7 @@ La pregunta que debemos responder en este caso es: **¿Cómo voy a resolver el p
 
 El nombre de esta fase es muy descriptivo. Consiste en codificar la solución al problema que nos han propuesto.
 
-Cabe destacar que se debe usar como base el diseño realizado y seguirlo y que se deben elegir tanto un programador o programadores con la experiencia necesaria, como un lenguaje que nos permita llevar a cabo la labor correctamente.
+Cabe destacar que se debe usar como base el diseño realizado y seguirlo y que se deben elegir tanto un programador o programadores con la experiencia necesaria, como un lenguaje que nos permita llelet a cabo la labor correctamente.
 
 ### Pruebas
 
@@ -85,13 +85,13 @@ Tipos de datos básicos o primitivos:
 - Números enteros (pueden o no incluir negativos)
 - Número reales (con decimales y pueden o no incluir negativos).
 
-Se han expuesto por orden de ocupación de espacio de memoria (en orden creciente) y cada lenguaje tiene subtipos o variantes Las cadenas de caracteres, es decir, las frases o conjuntos de caracteres (contraseñas por ejemplo), no se consideran tipos de datos básicos.
+Se han expuesto por orden de ocupación de espacio de memoria (en orden creciente) y cada lenguaje tiene subtipos o letiantes Las cadenas de caracteres, es decir, las frases o conjuntos de caracteres (contraseñas por ejemplo), no se consideran tipos de datos básicos.
 
 ## Tablas de verdad AND, OR y NOT
 
 ![img](../../assets/clase9/AND_OR_NOT.png)
 
-## Variables
+## variables
 
 Este es un concepto general de programación. Se usan para almacenar valores o resultados, pueden ser de cualquier tipo de datos y lo novedoso es que les puede poner un nombre.
 
@@ -100,22 +100,22 @@ A más bajo nivel, es un hueco en memoria volátil (RAM), que tiene un tamaño a
 Ejemplo en JavaScript:
 
 ```JavaScript
-var n = 9; //usada para variables globales
+let n = 9; //usada para variables globales
 let n2 = 8; //usada para variables locales
 
-var a = true; //Booleano
-var c = "a"; //Caracter
-var n3 = 7; //Entero
-var n4 = 6.78; //Real
+let a = true; //Booleano
+let c = "a"; //Caracter
+let n3 = 7; //Entero
+let n4 = 6.78; //Real
 ```
 
-[VAR](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/var)
+[let](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/let)
 
 [LET](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/let)
 
 ## Constantes
 
-Se trata del mismo concepto de variable, pero la idea es que el valor que contiene no se va a cambiar durante todo el tiempo que dura la ejecución de tu programa.
+Se trata del mismo concepto de letiable, pero la idea es que el valor que contiene no se va a cambiar durante todo el tiempo que dura la ejecución de tu programa.
 
 ```JavaScript
 const PI = 3.1416;
@@ -172,7 +172,7 @@ Se trata de elementos que almacenan más un caracter, la disposición de los mis
 Ejemplo:
 
 ```JavaScript
-var frase = "Hola Mundo!";
+let frase = "Hola Mundo!";
 alert(frase);
 ```
 
