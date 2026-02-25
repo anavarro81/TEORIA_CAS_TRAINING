@@ -50,4 +50,8 @@
 | [Clase_9_5](./teoria/clase9/clase9_5.md)    | Ejercicios                                  |
 
 
+## CSS
 
+| Teoría                                   | Contenido                                    |
+| ---------------------------------------- | -------------------------------------------- |
+| [Clase_10_1](./teoria/clase10/clase10_1.md)    | Ejercicio Spotify              |
