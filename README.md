@@ -62,3 +62,4 @@
 | Teoría                                      | Contenido                                   |
 | ------------------------------------------- | ------------------------------------------- |
 | [Clase_11_1](./teoria/clase11/clase11_1.md)    | Subprogramas              |
+| [Clase_11_2](./teoria/clase11/clase11_2.md)    | Ejercicios              |
