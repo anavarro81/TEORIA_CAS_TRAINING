@@ -65,3 +65,10 @@
 | [Clase_11_2](./teoria/clase11/clase11_2.md)    | Ejercicios              |
 | [Clase_12_1](./teoria/clase12/clase12_1.md)    | DOM Consulta de información              |
 | [Clase_12_2](./teoria/clase12/clase12_2.md)    | Ejercicio Cartelera              |
+
+## Enunciados y soluciones Examen MOD 1
+
+| Teoría                                      | Contenido                                   |
+| ------------------------------------------- | ------------------------------------------- |
+| [MOD1_Teorico](./teoria/examen/mod1/teorico.md)    | Examen teórico              |
+| [MOD1_Practico](./teoria/examen/mod1/practico.md)    | Examen práctico              |
