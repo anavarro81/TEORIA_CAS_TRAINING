@@ -64,14 +64,14 @@ Observaciones importantes:
 ```
 6. En emmet esta abreviatura: div#hero.wrapper genera…
 ```
-	a. <div id="hero" class="wrapper"></div> 
-	b. <div name="hero" class="wrapper"></div> 
-	c. <div id="wrapper" class="hero"></div>
+        a. <div id="hero" class="wrapper"></div> 
+        b. <div name="hero" class="wrapper"></div> 
+        c. <div id="wrapper" class="hero"></div>
         d. Ninguna es correcta
 ```
 7. Si estamos en un Windows la siguiente ruta es: 
 		
-        **E:\users\pedro\Desktop\projects\front**
+        E:\users\pedro\Desktop\projects\front
 
 ```
         a. Incorrecta
