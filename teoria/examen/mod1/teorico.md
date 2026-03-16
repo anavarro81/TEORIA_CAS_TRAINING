@@ -97,6 +97,7 @@ Observaciones importantes:
 ```
 
 10. A partir del siguiente código JS, indica cuál es la salida que se verá en la consola:
+```
 		let nota = 7;
 		if (nota >= 9) {
   		console.log("Sobresaliente");
@@ -105,6 +106,8 @@ Observaciones importantes:
 		} else {
   		console.log("Suspenso");
 		}
+
+```
 
 ```
         a. Sobresaliente 
