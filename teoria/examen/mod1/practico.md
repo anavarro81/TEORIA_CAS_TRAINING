@@ -13,7 +13,7 @@
 * {
     margin: 0; /*Quitamos margen por defecto*/
     padding: 0; /*Quitamos relleno por defecto*/
-    box-sizing: border-box; /*Útil para inputs: Decimos que todos los elementos con marge, borde y padding quepan dentro de las cajas*/
+    box-sizing: border-box; /*Útil para inputs: Decimos que todos los elementos con margen, borde y padding quepan dentro de las cajas*/
 
     /*
     Si ponemos a un elemento 200px: 
