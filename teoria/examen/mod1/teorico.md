@@ -124,7 +124,7 @@ Observaciones importantes:
 3. c
 4. d
 5. c
-6. c
+6. a
 7. c
 8. c
 9. b
