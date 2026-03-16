@@ -72,3 +72,9 @@
 | ------------------------------------------- | ------------------------------------------- |
 | [MOD1_Teorico](./teoria/examen/mod1/teorico.md)    | Examen teórico              |
 | [MOD1_Practico](./teoria/examen/mod1/practico.md)    | Examen práctico              |
+
+## Ejercicios Resueltos
+
+| Teoría                                      | Contenido                                   |
+| ------------------------------------------- | ------------------------------------------- |
+| [Clase_13_1](./teoria/clase13/clase13_1.md)    | Ejercicios Análisis del problema resueltos (clase 9_1)             |
