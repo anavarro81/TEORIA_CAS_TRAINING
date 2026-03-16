@@ -24,7 +24,7 @@ Observaciones importantes:
 ## Preguntas: 
 
 1. ¿Cuál de las siguientes etiquetas indica que un documento html está en la versión HTML 5? 
-        ```
+```
         a. html5 
 
         b.<html> 
@@ -32,7 +32,7 @@ Observaciones importantes:
         c.<!DOCTYPE html> 
         
         d. <DOCTYPE html>
-        ```
+```
 2. ¿Cuál es la etiqueta html que se usa para definir listas de definición? 
         a. <ol> 
         b. <ul> 
