@@ -177,7 +177,6 @@ Un pull request (PR) en GitHub es una funcionalidad que permite a los desarrolla
 ![TALLER DE GIT](../../assets/clase14/git15.png "taller de git")
 
 
-***CLONAR UNA RAMA CONCRETA***
 
 * * * 
 ## EJERCICIOS
@@ -229,3 +228,12 @@ body{
 ```
 
 5. Una vez que hayais agregado los estilos y creado las ramas con sus correspondientes cambios hay que unir estos cambios con la rama de desarrollo **develop**.Una vez concluido y hayais resuelto todos los conflictos que puedan aparecer al unir las ramas descargar en local los cambios de la rama ***develop***.
+
+
+## AYUDA: 
+**CLONAR UNA RAMA CONCRETA:**
+
+```
+git clone -b <nombre-de-la-rama> --single-branch <url-del-repositorio>
+
+```
