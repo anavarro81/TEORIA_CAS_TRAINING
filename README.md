@@ -78,3 +78,13 @@
 | Teoría                                      | Contenido                                   |
 | ------------------------------------------- | ------------------------------------------- |
 | [Clase_13_1](./teoria/clase13/clase13_1.md)    | Ejercicios Análisis del problema resueltos (clase 9_1)             |
+
+
+## JS
+
+| Teoría                                      | Contenido                                   |
+| ------------------------------------------- | ------------------------------------------- |
+| [Clase_14_1](./teoria/clase14/clase14_1.md)    | DOM Continuación              |
+| [Clase_14_2](./teoria/clase14/clase14_2.md)    | querySelector y querySelectorAll              |
+| [Clase_14_3](./teoria/clase14/clase14_3.md)    | Taller Git y GitHub              |
+
