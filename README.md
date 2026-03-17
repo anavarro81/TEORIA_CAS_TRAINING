@@ -87,4 +87,5 @@
 | [Clase_14_1](./teoria/clase14/clase14_1.md)    | DOM Continuación              |
 | [Clase_14_2](./teoria/clase14/clase14_2.md)    | querySelector y querySelectorAll              |
 | [Clase_14_3](./teoria/clase14/clase14_3.md)    | Taller Git y GitHub              |
+| [Clase_15_1](./teoria/clase15/clase15_1.md)    | Eventos en JS              |
 
