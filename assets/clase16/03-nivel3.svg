@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560">
+  <!-- label -->
+  <rect x="0" y="0" width="560" height="22" fill="#fff0f2"/>
+  <text x="280" y="15" text-anchor="middle" font-family="Arial" font-size="11" fill="#e94560">Nivel 3 completado — Posicionamiento</text>
+
+  <!-- page bg -->
+  <rect x="0" y="22" width="560" height="538" fill="#f4f4f0"/>
+
+  <!-- article card -->
+  <rect x="40" y="38" width="480" height="494" rx="12" fill="white"/>
+
+  <!-- image dark -->
+  <rect x="40" y="38" width="480" height="110" rx="12" fill="#1a1a2e"/>
+  <rect x="40" y="100" width="480" height="48" fill="#1a1a2e"/>
+  <text x="280" y="100" text-anchor="middle" font-family="monospace" font-size="14" fill="#e94560" letter-spacing="4">RETRO GAMING</text>
+
+  <!-- cabecera: position relative annotation -->
+  <rect x="40" y="38" width="480" height="110" rx="12" fill="none" stroke="#e94560" stroke-width="1" stroke-dasharray="4 3" opacity="0.4"/>
+  <text x="44" y="52" font-family="monospace" font-size="9" fill="#e94560" opacity="0.7">.cabecera { position: relative }</text>
+
+  <!-- badge ahora POSICIONADO sobre la imagen -->
+  <rect x="56" y="122" width="90" height="20" rx="10" fill="#e94560"/>
+  <text x="101" y="136" text-anchor="middle" font-family="Arial" font-size="9" font-weight="bold" fill="white" letter-spacing="1">RETRO GAMING</text>
+
+  <!-- annotation: position absolute -->
+  <line x1="146" y1="132" x2="220" y2="108" stroke="#e94560" stroke-width="1" stroke-dasharray="3 2"/>
+  <rect x="220" y="98" width="156" height="18" rx="4" fill="#1a1a2e"/>
+  <text x="228" y="111" font-family="monospace" font-size="9" fill="#e94560">.categoria { position: absolute }</text>
+  <text x="228" y="128" font-family="monospace" font-size="9" fill="#e94560" opacity="0.8">  bottom: 14px; left: 14px</text>
+
+  <!-- titulo -->
+  <text x="64" y="182" font-family="Georgia" font-size="17" font-weight="bold" fill="#1a1a2e">Los 5 juegos que definieron una generación</text>
+
+  <!-- autor -->
+  <circle cx="82" cy="214" r="16" fill="#1a1a2e"/>
+  <text x="82" y="219" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold" fill="white">M</text>
+  <text x="106" y="210" font-family="Arial" font-size="11" font-weight="bold" fill="#1a1a2e">Mario García</text>
+  <text x="106" y="225" font-family="Arial" font-size="10" fill="#888780">12 de marzo, 2025 · 5 min de lectura</text>
+
+  <!-- separador -->
+  <line x1="64" y1="242" x2="496" y2="242" stroke="#eeeeee" stroke-width="1"/>
+
+  <!-- intro -->
+  <text x="64" y="264" font-family="Georgia" font-size="12" fill="#2c2c2a">Hubo una época en que los píxeles eran arte y los 8 bits</text>
+  <text x="64" y="280" font-family="Georgia" font-size="12" fill="#2c2c2a">eran música. Completar un nivel era motivo de celebración.</text>
+
+  <!-- blockquote -->
+  <rect x="64" y="298" width="3" height="44" fill="#e94560"/>
+  <text x="76" y="316" font-family="Georgia" font-size="12" font-style="italic" fill="#5f5e5a">"No necesitabas gráficos fotorrealistas para sentir</text>
+  <text x="76" y="332" font-family="Georgia" font-size="12" font-style="italic" fill="#5f5e5a">que estabas viviendo una aventura épica."</text>
+
+  <!-- subtitulo -->
+  <text x="64" y="362" font-family="Arial" font-size="9" font-weight="bold" fill="#e94560" letter-spacing="3">LOS IMPRESCINDIBLES</text>
+
+  <!-- lista -->
+  <text x="64" y="384" font-family="Arial" font-size="12" fill="#2c2c2a">Super Mario Bros (1985)</text>
+  <text x="64" y="402" font-family="Arial" font-size="12" fill="#2c2c2a">The Legend of Zelda (1986)</text>
+  <text x="64" y="420" font-family="Arial" font-size="12" fill="#2c2c2a">Pac-Man (1980)</text>
+  <text x="64" y="438" font-family="Arial" font-size="12" fill="#2c2c2a">Tetris (1984)</text>
+  <text x="64" y="456" font-family="Arial" font-size="12" fill="#2c2c2a">Street Fighter II (1991)</text>
+
+  <!-- parrafo final -->
+  <text x="64" y="484" font-family="Georgia" font-size="12" fill="#2c2c2a">Si creciste en los 80 o los 90... <tspan fill="#e94560">Descubre la historia aquí</tspan>.</text>
+</svg>

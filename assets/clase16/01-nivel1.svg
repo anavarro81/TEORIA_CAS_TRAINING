@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 490">
+  <rect width="560" height="490" fill="white"/>
+
+  <!-- label -->
+  <rect x="0" y="0" width="560" height="22" fill="#fff0f2"/>
+  <text x="280" y="15" text-anchor="middle" font-family="Arial" font-size="11" fill="#e94560">Nivel 1 completado — Texto</text>
+
+  <!-- imagen placeholder (sin css aún) -->
+  <rect x="0" y="22" width="560" height="100" fill="#cccccc"/>
+  <text x="280" y="77" text-anchor="middle" font-family="Arial" font-size="13" fill="#888888">[ imagen ]</text>
+
+  <!-- categoria: small uppercase gray -->
+  <text x="8" y="140" font-family="Arial" font-size="9" fill="#888888" letter-spacing="2">RETRO GAMING</text>
+
+  <!-- h1 georgia dark blue -->
+  <text x="8" y="166" font-family="Georgia" font-size="20" font-weight="bold" fill="#1a1a2e">Los 5 juegos que definieron</text>
+  <text x="8" y="189" font-family="Georgia" font-size="20" font-weight="bold" fill="#1a1a2e">una generación</text>
+
+  <!-- autor: Arial, smaller, muted -->
+  <text x="8" y="212" font-family="Arial" font-size="12" font-weight="bold" fill="#1a1a2e">Mario García</text>
+  <text x="8" y="227" font-family="Arial" font-size="11" fill="#888780">12 de marzo, 2025 · 5 min de lectura</text>
+
+  <!-- intro: Georgia, good line-height, dark -->
+  <text x="8" y="252" font-family="Georgia" font-size="13" fill="#2c2c2a">Hubo una época en que los píxeles eran arte y los 8 bits eran música.</text>
+  <text x="8" y="270" font-family="Georgia" font-size="13" fill="#2c2c2a">Una época en que completar un nivel era motivo de celebración.</text>
+
+  <!-- blockquote: italic, gray -->
+  <text x="8" y="296" font-family="Georgia" font-size="13" font-style="italic" fill="#5f5e5a">"No necesitabas gráficos fotorrealistas para sentir que</text>
+  <text x="8" y="313" font-family="Georgia" font-size="13" font-style="italic" fill="#5f5e5a">estabas viviendo una aventura épica."</text>
+
+  <!-- h2: Arial uppercase red spaced -->
+  <text x="8" y="340" font-family="Arial" font-size="9" font-weight="bold" fill="#e94560" letter-spacing="3">LOS IMPRESCINDIBLES</text>
+
+  <!-- lista: Arial, bullets (sin quitar aún), mejor line-height -->
+  <text x="8" y="362" font-family="Arial" font-size="12" fill="#2c2c2a">• Super Mario Bros (1985)</text>
+  <text x="8" y="380" font-family="Arial" font-size="12" fill="#2c2c2a">• The Legend of Zelda (1986)</text>
+  <text x="8" y="398" font-family="Arial" font-size="12" fill="#2c2c2a">• Pac-Man (1980)</text>
+  <text x="8" y="416" font-family="Arial" font-size="12" fill="#2c2c2a">• Tetris (1984)</text>
+  <text x="8" y="434" font-family="Arial" font-size="12" fill="#2c2c2a">• Street Fighter II (1991)</text>
+
+  <!-- enlace rojo -->
+  <text x="8" y="460" font-family="Georgia" font-size="13" fill="#2c2c2a">Si creciste en los 80 o los 90... <tspan fill="#e94560">Descubre la historia aquí</tspan>.</text>
+</svg>
