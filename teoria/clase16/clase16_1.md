@@ -16,11 +16,13 @@ Esto es lo que tiene que quedar al terminar:
 
 ## 📂 Ficheros
 
+Puedes encontrarlos aquí: [Ficheros](../../assets/clase16/ficheros/)
+
 ```
 ejercicio-css-retro/
-├── index.html      ← no lo toques
-├── style.css       ← aquí trabajas tú
-└── img/            ← imágenes del enunciado
+├── index.html       ← no lo toques
+├── style.css        ← aquí trabajas tú, créalo y coméntalo para que esté lo más organizado posible
+└── img/cabecera.png ← ruta imagen de cabecera imagen cabecera
 ```
 
 Abre `index.html` en el navegador y `style.css` en tu editor. Recarga el navegador después de cada cambio.
