@@ -68,7 +68,7 @@ Antes de pensar en cajas ni colores, el texto tiene que ser **legible y con pers
 
 ## Nivel 2 — Dales forma y espacio
 
-> ⏱️ ~25 minutos · Modelo de caja
+> Modelo de caja
 
 El texto ya tiene personalidad pero flota en el vacío. Ahora el artículo necesita **existir como objeto visual**: un contenedor blanco centrado en un fondo gris, con imagen, con avatar y con espacio interior.
 
@@ -99,7 +99,7 @@ El texto ya tiene personalidad pero flota en el vacío. Ahora el artículo neces
 
 ## Nivel 3 — El badge flota sobre la imagen
 
-> ⏱️ ~20 minutos · Posicionamiento
+> Posicionamiento
 
 La etiqueta `.categoria` ("Retro Gaming") está ahora dentro del flujo normal del HTML, justo debajo de la imagen. El reto es **sacarla del flujo y pegarla encima de la foto**, en la esquina inferior izquierda, como hacen todos los blogs y periódicos digitales.
 
@@ -126,7 +126,7 @@ La etiqueta `.categoria` ("Retro Gaming") está ahora dentro del flujo normal de
 
 ## Nivel 4 — La magia invisible
 
-> ⏱️ ~25 minutos · Pseudoclases y pseudoelementos
+> Pseudoclases y pseudoelementos
 
 El último nivel **no añade ningún elemento al HTML**, pero el resultado parece que sí. Los pseudoelementos crean contenido decorativo con CSS puro, y las pseudoclases añaden comportamiento al hover.
 
