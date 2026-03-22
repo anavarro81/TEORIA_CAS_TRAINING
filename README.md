@@ -89,3 +89,8 @@
 | [Clase_14_3](./teoria/clase14/clase14_3.md)    | Taller Git y GitHub              |
 | [Clase_15_1](./teoria/clase15/clase15_1.md)    | Eventos en JS              |
 
+## CSS
+
+| Teoría                                   | Contenido                                    |
+| ---------------------------------------- | -------------------------------------------- |
+| [Clase_16_1](./teoria/clase16/clase16_1.md)    | Ejercicio CSS por niveles Blog              |
