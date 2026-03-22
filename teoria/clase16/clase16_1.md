@@ -10,7 +10,7 @@ Vas a transformar un artículo de videojuegos retro de texto plano sin estilo a 
 
 Esto es lo que tiene que quedar al terminar:
 
-![Objetivo final](./img/04-objetivo-final.png)
+![Objetivo final](../../assets/clase16/04-objetivo-final.png)
 
 ---
 
@@ -20,7 +20,6 @@ Esto es lo que tiene que quedar al terminar:
 ejercicio-css-retro/
 ├── index.html      ← no lo toques
 ├── style.css       ← aquí trabajas tú
-├── solucion.css    ← solo cuando acabes
 └── img/            ← imágenes del enunciado
 ```
 
@@ -32,7 +31,7 @@ Abre `index.html` en el navegador y `style.css` en tu editor. Recarga el navegad
 
 Sin CSS, el navegador muestra algo así:
 
-![Sin CSS](./img/00-sin-css.png)
+![Sin CSS](../../assets/clase16/00-sin-css.png)
 
 Todo el contenido existe en el HTML — fuentes del sistema, sin layout, sin colores, sin estructura visual. Tu trabajo es transformarlo.
 
@@ -40,7 +39,7 @@ Todo el contenido existe en el HTML — fuentes del sistema, sin layout, sin col
 
 ## Nivel 1 — El texto tiene que respirar
 
-> ⏱️ ~25 minutos · Propiedades de texto
+> Propiedades de texto
 
 Antes de pensar en cajas ni colores, el texto tiene que ser **legible y con personalidad**. En este nivel solo tocas propiedades de texto. El navegador sigue mostrando el artículo a ancho completo, pero las fuentes, tamaños y colores ya empiezan a contar una historia.
 
@@ -52,7 +51,7 @@ Antes de pensar en cajas ni colores, el texto tiene que ser **legible y con pers
 
 | Antes | Nivel 1 |
 |-------|---------|
-| ![Sin CSS](./img/00-sin-css.png) | ![Nivel 1](./img/01-nivel1.png) |
+| ![Sin CSS](../../assets/clase16/00-sin-css.png) | ![Nivel 1](../../assets/clase16/01-nivel1.png) |
 
 ### Checklist
 
@@ -81,7 +80,7 @@ El texto ya tiene personalidad pero flota en el vacío. Ahora el artículo neces
 
 | Nivel 1 | Nivel 2 |
 |---------|---------|
-| ![Nivel 1](./img/01-nivel1.png) | ![Nivel 2](./img/02-nivel2.png) |
+| ![Nivel 1](../../assets/clase16/01-nivel1.png) | ![Nivel 2](../../assets/clase16/02-nivel2.png) |
 
 ### Checklist
 
@@ -112,7 +111,7 @@ La etiqueta `.categoria` ("Retro Gaming") está ahora dentro del flujo normal de
 
 | Nivel 2 | Nivel 3 |
 |---------|---------|
-| ![Nivel 2](./img/02-nivel2.png) | ![Nivel 3](./img/03-nivel3.png) |
+| ![Nivel 2](../../assets/clase16/02-nivel2.png) | ![Nivel 3](../../assets/clase16/03-nivel3.png) |
 
 ### Checklist
 
@@ -139,7 +138,7 @@ El último nivel **no añade ningún elemento al HTML**, pero el resultado parec
 
 | Nivel 3 | Nivel 4 (objetivo final) |
 |---------|--------------------------|
-| ![Nivel 3](./img/03-nivel3.png) | ![Objetivo final](./img/04-objetivo-final.png) |
+| ![Nivel 3](../../assets/clase16/03-nivel3.png) | ![Objetivo final](../../assets/clase16/04-objetivo-final.png) |
 
 ### Checklist
 
