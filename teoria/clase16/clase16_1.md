@@ -1,6 +1,6 @@
 # 🕹️ Ejercicio CSS: El Artículo Retro
 
-> **Duración:** 2 horas · **4 niveles** · Solo editas `style.css` · El HTML no se toca
+> · Solo editas `style.css` · El HTML no se toca
 
 Vas a transformar un artículo de videojuegos retro de texto plano sin estilo a una página con tipografía, layout, posicionamiento y efectos interactivos, **nivel a nivel**. Cada nivel introduce un grupo de propiedades CSS nuevas.
 
