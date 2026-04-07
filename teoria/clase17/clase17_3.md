@@ -5,7 +5,7 @@ Convertir una cadena a un objeto nativo se denomina parsing, mientras que conver
 
 Veamos ejemplos de JSON: 
 
-![img](../../assets/clase12/json.png)
+![img](../../assets/clase17/json.png)
 
 Un ejemplo con conversión: 
 
