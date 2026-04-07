@@ -100,3 +100,5 @@
 | Teoría                                   | Contenido                                    |
 | ---------------------------------------- | -------------------------------------------- |
 | [Clase_17_1](./teoria/clase17/clase17_1.md)    | Ejercicios DOM              |
+| [Clase_17_2](./teoria/clase17/clase17_2.md)    | POO              |
+| [Clase_17_3](./teoria/clase17/clase17_3.md)    | JSON              |
