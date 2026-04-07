@@ -94,3 +94,9 @@
 | Teoría                                   | Contenido                                    |
 | ---------------------------------------- | -------------------------------------------- |
 | [Clase_16_1](./teoria/clase16/clase16_1.md)    | Ejercicio CSS por niveles Blog              |
+
+## JS
+
+| Teoría                                   | Contenido                                    |
+| ---------------------------------------- | -------------------------------------------- |
+| [Clase_17_1](./teoria/clase17/clase17_1.md)    | Ejercicios DOM              |
