@@ -102,3 +102,7 @@
 | [Clase_17_1](./teoria/clase17/clase17_1.md)    | Ejercicios DOM              |
 | [Clase_17_2](./teoria/clase17/clase17_2.md)    | POO              |
 | [Clase_17_3](./teoria/clase17/clase17_3.md)    | JSON              |
+| [Clase_18_1](./teoria/clase18/clase18_1.md)    | 	Formas Alternativas de Condicional Simple              |
+| [Clase_18_2](./teoria/clase18/clase18_2.md)    | Boolean              |
+| [Clase_18_3](./teoria/clase18/clase18_3.md)    | String              |
+| [Clase_18_4](./teoria/clase18/clase18_3.md)    | Array              |
