@@ -47,23 +47,6 @@ Vamos a ver ejemplos por serparado:
 
 ```
 
-
-## Ejemplos objeto Boolean
-
-```js
-
-    console.log(Boolean(1 > 3));    //booleano
-    console.log(!!(7 > 3));         //booleano 
-    console.log(new Boolean(7 > 3)); //dirección de memoria
-    console.log(typeof(Boolean(1 > 3)));//boolean
-    console.log(typeof(Boolean));//Función
-
-    console.log(Boolean("Hola"));   //true
-    console.log(Boolean([1,2,3]));  //true
-    console.log(Boolean(new String("Hola")));   //true
-    console.log(typeof(Boolean(new String("Hola"))));   //boolean
-
-```
 ### Ejercicio
 1. Utilizando objetos Boolean realiza un programa que indique si un array de 6 elementos solicitado al usuario se encuentra ordenado de la siguiente forma (e1 > e3, e2 < e4 y e5 = e6)
 
