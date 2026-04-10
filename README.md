@@ -105,4 +105,4 @@
 | [Clase_18_1](./teoria/clase18/clase18_1.md)    | 	Formas Alternativas de Condicional Simple              |
 | [Clase_18_2](./teoria/clase18/clase18_2.md)    | Boolean              |
 | [Clase_18_3](./teoria/clase18/clase18_3.md)    | String              |
-| [Clase_18_4](./teoria/clase18/clase18_3.md)    | Array              |
+| [Clase_18_4](./teoria/clase18/clase18_4.md)    | Array              |
