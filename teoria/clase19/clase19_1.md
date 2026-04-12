@@ -156,4 +156,4 @@ La diferencia real está en el orden: con mobile first, cada media query _añade
 
 ## Ejemplo: Revisar todo el CSS y "jugar con él"
 
-[Ver ejemplo animado con media queries →](https://github.com/daviniadelarosa/queriesZombie)
+[Ver ejemplo animado con media queries](https://github.com/daviniadelarosa/queriesZombie)
