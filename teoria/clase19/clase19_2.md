@@ -24,7 +24,7 @@ Realiza usando media queries la siguiente animación:
 
 ---
 
-![Especificación visual de la carrera](spec.svg)
+![Especificación visual de la carrera](../../assets/clase19/spec.svg)
 
 ---
 
