@@ -1,6 +1,6 @@
 # 🏁 La Carrera
 
-**En parejas **
+**En parejas**
 
 A partir del siguiente HTML simple:
 
