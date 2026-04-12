@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="monospace, sans-serif">
+
+  <!-- BG -->
+  <rect width="860" height="340" fill="#f5f3ee" rx="12"/>
+
+  <!-- Title -->
+  <text x="430" y="28" text-anchor="middle" font-size="13" font-weight="700" fill="#888" letter-spacing="2">CÓMO DEBE VERSE AL ENSANCHAR LA VENTANA</text>
+
+  <!-- Helper: scene macro positions
+       7 scenes, row1: 4 scenes, row2: 3 scenes
+       scene w=104, h=64, gap=16, arrow=20
+       row1 x starts: 16, then +140 each
+       row2 x starts: 86, then +140 each
+  -->
+
+  <!-- ===================== ROW 1 ===================== -->
+
+  <!-- SCENE 1: base -->
+  <g transform="translate(16, 50)">
+    <rect width="104" height="64" rx="6" fill="#87CEEB"/>
+    <rect y="35" width="104" height="29" rx="0" fill="#5a9e3a"/>
+    <rect y="58" width="104" height="6" rx="0" fill="#5a9e3a"/>
+    <rect width="104" height="64" rx="6" fill="none" stroke="#ccc" stroke-width="1"/>
+    <circle cx="84" cy="13" r="7" fill="#FFD700"/>
+    <!-- label -->
+    <rect x="20" y="70" width="64" height="18" rx="9" fill="#e8e8e8"/>
+    <text x="52" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#666">BASE</text>
+    <text x="52" y="100" text-anchor="middle" font-size="10" fill="#777">solo escenario</text>
+  </g>
+
+  <!-- arrow 1→2 -->
+  <text x="127" y="90" text-anchor="middle" font-size="22" fill="#bbb">→</text>
+
+  <!-- SCENE 2: 200px -->
+  <g transform="translate(140, 50)">
+    <rect width="104" height="64" rx="6" fill="#87CEEB"/>
+    <rect y="35" width="104" height="29" rx="0" fill="#5a9e3a"/>
+    <rect y="58" width="104" height="6" rx="0" fill="#5a9e3a"/>
+    <rect width="104" height="64" rx="6" fill="none" stroke="#ccc" stroke-width="1"/>
+    <circle cx="84" cy="13" r="7" fill="#FFD700"/>
+    <text x="8" y="54" font-size="20">🐢</text>
+    <!-- label -->
+    <rect x="14" y="70" width="76" height="18" rx="9" fill="#dbeafe"/>
+    <text x="52" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">200px</text>
+    <text x="52" y="100" text-anchor="middle" font-size="10" fill="#777">aparece tortuga</text>
+  </g>
+
+  <!-- arrow 2→3 -->
+  <text x="251" y="90" text-anchor="middle" font-size="22" fill="#bbb">→</text>
+
+  <!-- SCENE 3: 400px -->
+  <g transform="translate(264, 50)">
+    <rect width="104" height="64" rx="6" fill="#87CEEB"/>
+    <rect y="35" width="104" height="29" rx="0" fill="#5a9e3a"/>
+    <rect y="58" width="104" height="6" rx="0" fill="#5a9e3a"/>
+    <rect width="104" height="64" rx="6" fill="none" stroke="#ccc" stroke-width="1"/>
+    <circle cx="84" cy="13" r="7" fill="#FFD700"/>
+    <text x="6" y="54" font-size="18">🐢</text>
+    <text x="28" y="54" font-size="20">🐇</text>
+    <!-- label -->
+    <rect x="14" y="70" width="76" height="18" rx="9" fill="#dbeafe"/>
+    <text x="52" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">400px</text>
+    <text x="52" y="100" text-anchor="middle" font-size="10" fill="#777">aparece liebre</text>
+  </g>
+
+  <!-- arrow 3→4 -->
+  <text x="375" y="90" text-anchor="middle" font-size="22" fill="#bbb">→</text>
+
+  <!-- SCENE 4: 600px -->
+  <g transform="translate(388, 50)">
+    <rect width="104" height="64" rx="6" fill="#87CEEB"/>
+    <rect y="35" width="104" height="29" rx="0" fill="#5a9e3a"/>
+    <rect y="58" width="104" height="6" rx="0" fill="#5a9e3a"/>
+    <rect width="104" height="64" rx="6" fill="none" stroke="#ccc" stroke-width="1"/>
+    <circle cx="84" cy="13" r="7" fill="#FFD700"/>
+    <text x="4" y="54" font-size="17">🐢</text>
+    <text x="38" y="54" font-size="20">🐇</text>
+    <text x="82" y="52" font-size="17">🏁</text>
+    <!-- label -->
+    <rect x="14" y="70" width="76" height="18" rx="9" fill="#dbeafe"/>
+    <text x="52" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">600px</text>
+    <text x="52" y="100" text-anchor="middle" font-size="10" fill="#777">liebre adelanta · meta</text>
+  </g>
+
+  <!-- vertical arrow row1→row2 -->
+  <text x="740" y="110" text-anchor="middle" font-size="20" fill="#bbb">↓</text>
+
+  <!-- ===================== ROW 2 ===================== -->
+
+  <!-- SCENE 5: 800px -->
+  <g transform="translate(632, 170)">
+    <rect width="104" height="64" rx="6" fill="#87CEEB"/>
+    <rect y="35" width="104" height="29" rx="0" fill="#5a9e3a"/>
+    <rect y="58" width="104" height="6" rx="0" fill="#5a9e3a"/>
+    <rect width="104" height="64" rx="6" fill="none" stroke="#ccc" stroke-width="1"/>
+    <circle cx="84" cy="13" r="7" fill="#FFD700"/>
+    <text x="4" y="54" font-size="17">🐢</text>
+    <text x="56" y="52" font-size="16">💤</text>
+    <text x="80" y="52" font-size="17">🏁</text>
+    <!-- label -->
+    <rect x="14" y="70" width="76" height="18" rx="9" fill="#dbeafe"/>
+    <text x="52" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">800px</text>
+    <text x="52" y="100" text-anchor="middle" font-size="10" fill="#777">liebre duerme</text>
+  </g>
+
+  <!-- arrow 5←6 (right to left in row 2) -->
+  <text x="626" y="210" text-anchor="middle" font-size="22" fill="#bbb">←</text>
+
+  <!-- SCENE 6: 1000px -->
+  <g transform="translate(508, 170)">
+    <rect width="104" height="64" rx="6" fill="#87CEEB"/>
+    <rect y="35" width="104" height="29" rx="0" fill="#5a9e3a"/>
+    <rect y="58" width="104" height="6" rx="0" fill="#5a9e3a"/>
+    <rect width="104" height="64" rx="6" fill="none" stroke="#ccc" stroke-width="1"/>
+    <circle cx="84" cy="13" r="7" fill="#FFD700"/>
+    <text x="68" y="53" font-size="18">🐢</text>
+    <text x="82" y="51" font-size="17">🏁</text>
+    <!-- label -->
+    <rect x="10" y="70" width="84" height="18" rx="9" fill="#dbeafe"/>
+    <text x="52" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#1e40af">1000px</text>
+    <text x="52" y="100" text-anchor="middle" font-size="10" fill="#777">¡tortuga llega!</text>
+  </g>
+
+  <!-- arrow 6←7 -->
+  <text x="502" y="210" text-anchor="middle" font-size="22" fill="#bbb">←</text>
+
+  <!-- SCENE 7: 1200px -->
+  <g transform="translate(384, 170)">
+    <rect width="104" height="64" rx="6" fill="#87CEEB"/>
+    <rect y="35" width="104" height="29" rx="0" fill="#5a9e3a"/>
+    <rect y="58" width="104" height="6" rx="0" fill="#5a9e3a"/>
+    <rect width="104" height="64" rx="6" fill="none" stroke="#ccc" stroke-width="1"/>
+    <circle cx="84" cy="13" r="7" fill="#FFD700"/>
+    <text x="36" y="52" font-size="28">🏆</text>
+    <!-- label -->
+    <rect x="10" y="70" width="84" height="18" rx="9" fill="#dcfce7"/>
+    <text x="52" y="82" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">1200px</text>
+    <text x="52" y="100" text-anchor="middle" font-size="10" fill="#777">trofeo + texto</text>
+  </g>
+
+  <!-- Reading direction hint row 2 -->
+  <text x="180" y="200" text-anchor="middle" font-size="11" fill="#bbb">← leer de derecha a izquierda</text>
+
+  <!-- Legend -->
+  <rect x="16" y="285" width="828" height="40" rx="8" fill="#eeecea"/>
+  <text x="36" y="309" font-size="12" fill="#666">Personajes:</text>
+  <text x="118" y="309" font-size="14">🐢</text><text x="136" y="309" font-size="11" fill="#555">tortuga</text>
+  <text x="196" y="309" font-size="14">🐇</text><text x="214" y="309" font-size="11" fill="#555">liebre</text>
+  <text x="264" y="309" font-size="14">💤</text><text x="282" y="309" font-size="11" fill="#555">durmiendo</text>
+  <text x="358" y="309" font-size="14">🏁</text><text x="376" y="309" font-size="11" fill="#555">meta</text>
+  <text x="420" y="309" font-size="14">🏆</text><text x="438" y="309" font-size="11" fill="#555">trofeo</text>
+  <text x="540" y="309" font-size="11" fill="#999">Abre DevTools · modo responsive · empieza desde ~100px y ve ensanchando</text>
+
+</svg>

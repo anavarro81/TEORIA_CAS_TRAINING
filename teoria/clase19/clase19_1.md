@@ -135,6 +135,25 @@ La diferencia real está en el orden: con mobile first, cada media query _añade
 
 ---
 
-## Ejercicio
+## Ejercicio 1:
+
+### Ejercicio
+
+1. Debe tener **Logotipo** una imágen principal que se adapte según:
+   - Para **Desktop** debe de estar arriba a la izquierda.
+   - Para **Tablet** debe estar arriba centrada y ajustada.
+   - Para **Movil** que la imagen se encoja a la mitad y centrada.
+
+2. Crear un **Nav** que tenga 4 items, inicio, contacto, galería y perfil.
+   - Para **Desktop** debe de estar arriba en todo el ancho de la web, debajo del logo.
+   - Para **Tablet** debe de estar lateral en forma de columna a la derecha.
+   - Para **Movil** que esté abajo y se adapte al ancho de la pantalla.
+
+3. Crear un **Footer**
+   - Para **Desktop** un Div que contenga el texto "CAS Training" centrado.
+   - Para **Tablet** un Div que contenga el texto "CAS Training" centrado.
+   - Para **Movil** que se oculte.
+
+## Ejemplo: Revisar todo el CSS y "jugar con él"
 
 [Ver ejemplo animado con media queries →](https://github.com/daviniadelarosa/queriesZombie)
