@@ -43,8 +43,8 @@ Después de `@media` podemos especificar a qué tipo de medio se aplica, aunque 
 
 ### Condiciones más usadas
 
-- **`min-width`** — los estilos se aplican cuando el viewport es *igual o mayor* que ese valor.
-- **`max-width`** — los estilos se aplican cuando el viewport es *igual o menor* que ese valor.
+- **`min-width`** — los estilos se aplican cuando el viewport es _igual o mayor_ que ese valor.
+- **`max-width`** — los estilos se aplican cuando el viewport es _igual o menor_ que ese valor.
 - **`orientation: landscape`** — cuando el ancho es mayor que el alto (modo horizontal).
 
 Se pueden combinar con `and`:
@@ -57,13 +57,13 @@ Se pueden combinar con `and`:
 
 ### Breakpoints más comunes
 
-| Breakpoint | Dispositivo objetivo |
-|---|---|
-| Sin media query | Móvil (estilos base) |
-| `min-width: 600px` | Móviles grandes / horizontal |
-| `min-width: 768px` | Tablets |
+| Breakpoint          | Dispositivo objetivo            |
+| ------------------- | ------------------------------- |
+| Sin media query     | Móvil (estilos base)            |
+| `min-width: 600px`  | Móviles grandes / horizontal    |
+| `min-width: 768px`  | Tablets                         |
 | `min-width: 1024px` | Tablets horizontal / escritorio |
-| `min-width: 1200px` | Escritorios anchos |
+| `min-width: 1200px` | Escritorios anchos              |
 
 > No son reglas fijas. Lo ideal es añadir breakpoints cuando el contenido lo necesite, no porque "eso es lo que hay que poner".
 
@@ -71,12 +71,14 @@ Se pueden combinar con `and`:
 
 ## Mobile First
 
+![img](../../assets/clase19/mobile_vs_webD.png)
+
 **Mobile first** significa escribir primero los estilos para móvil y luego ir añadiendo estilos para pantallas más grandes con `min-width`.
 
 ### ¿Por qué mobile first?
 
 - El tráfico web es mayoritariamente móvil.
-- Es más fácil *añadir* complejidad visual que *quitarla*.
+- Es más fácil _añadir_ complejidad visual que _quitarla_.
 - El CSS resultante es más limpio y menos repetitivo.
 
 ### Desktop first vs Mobile first
@@ -103,7 +105,7 @@ Se pueden combinar con `and`:
 }
 ```
 
-La diferencia real está en el orden: con mobile first, cada media query *añade*, no deshace.
+La diferencia real está en el orden: con mobile first, cada media query _añade_, no deshace.
 
 ### Estructura típica mobile first
 
