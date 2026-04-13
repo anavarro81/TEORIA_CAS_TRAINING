@@ -106,3 +106,11 @@
 | [Clase_18_2](./teoria/clase18/clase18_2.md)    | Boolean              |
 | [Clase_18_3](./teoria/clase18/clase18_3.md)    | String              |
 | [Clase_18_4](./teoria/clase18/clase18_4.md)    | Array              |
+
+
+## CSS
+
+| Teoría                                   | Contenido                                    |
+| ---------------------------------------- | -------------------------------------------- |
+| [Clase_19_1](./teoria/clase19/clase19_1.md)    | Mobile First - Media Queries              |
+| [Clase_19_](./teoria/clase19/clase19_2.md)    | Práctica emojis              |
