@@ -45,6 +45,6 @@ Realiza usando media queries la siguiente animación:
 ## Reglas
 
 - Tenéis que crear el HTML y el CSS completos vosotros.
-- El `index.html` que os damos ya tiene los emojis. No lo modifiquéis.
+- El `index.html` que os damos ya tiene los emojis.
 - No hay una solución única. Cada pareja puede tomar sus propias decisiones.
 - Si terminais antes de tiempo: añadid algo a la historia que no estaba en el enunciado.
