@@ -116,3 +116,37 @@
 | [Clase_19_2](./teoria/clase19/clase19_2.md)    | Práctica emojis              |
 | [Clase_20_1](./teoria/clase20/clase20_1.md)    | Ejemplos Mobile First              |
 | [Clase_20_2](./teoria/clase20/clase20_2.md)    | Práctica Web de PixelForge Studios             |
+
+
+## JS
+
+| Teoría                                   | Contenido                                    |
+| ---------------------------------------- | -------------------------------------------- |
+| [Clase_21_1](./teoria/clase21/clase21_1.md)    | Solución ejercicio fechas             |
+| [Clase_22_1](./teoria/clase22/clase22_1.md)    | Web Storage y Object Methods            |
+| [Clase_22_2](./teoria/clase22/clase22_2.md)    | Ampliación de funciones y destructuring |
+| [Clase_22_3](./teoria/clase22/clase22_3.md)    | spread y rest            |
+| [Clase_22_4](./teoria/clase22/clase22_4.md)    | Excepciones             |
+| [Clase_22_5](./teoria/clase22/clase22_5.md)    | Solución matriz filter                                  |
+| [Clase_23_1](./teoria/clase23/clase23_1.md)    | Promesas y fetch           |
+| [Clase_23_2](./teoria/clase23/clase23_2.md)    | Ejercicio equipo |
+| [Clase_24_1](./teoria/clase24/clase24_1.md)    | Ejercicio Promesas, JSON, Local Storage y Gráficas  |
+| [Clase_25_1](./teoria/clase25/clase25_1.md)    | Quiz de Halloween           |
+| [Clase_25_2](./teoria/clase25/clase25_2.md)    | Firebase |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Clase 17_1	
+Clase 17_2	
