@@ -114,3 +114,5 @@
 | ---------------------------------------- | -------------------------------------------- |
 | [Clase_19_1](./teoria/clase19/clase19_1.md)    | Mobile First - Media Queries              |
 | [Clase_19_2](./teoria/clase19/clase19_2.md)    | Práctica emojis              |
+| [Clase_20_1](./teoria/clase20/clase20_1.md)    | Ejemplos Mobile First              |
+| [Clase_19_2](./teoria/clase19/clase19_2.md)    | Práctica Web de PixelForge Studios             |
