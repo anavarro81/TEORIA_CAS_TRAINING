@@ -144,7 +144,7 @@
 
 | Teoría                                   | Contenido                                    |
 | ---------------------------------------- | -------------------------------------------- |
-| [Clase_27_1](./teoria/clase26/clase26_1.md)    | Naming clases CSS: BEM            |
-| [Clase_27_2](./teoria/clase26/clase26_2.md)    | Naming clases CSS: SUIT CSS |
-| [Clase_27_3](./teoria/clase26/clase26_3.md)    | Depuración en el Chrome            |
+| [Clase_27_1](./teoria/clase27/clase27_1.md)    | Naming clases CSS: BEM            |
+| [Clase_27_2](./teoria/clase27/clase27_2.md)    | Naming clases CSS: SUIT CSS |
+| [Clase_27_3](./teoria/clase27/clase27_3.md)    | Depuración en el Chrome            |
 
