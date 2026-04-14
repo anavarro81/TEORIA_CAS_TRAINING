@@ -66,4 +66,4 @@ Si no hemos accedido nunca, nos pedirá un usuario/contraseña de Google.
 
 A partir de la siguiente información, diseña y elabora un JSON que la contenga y permita acceder de manera lo más sencilla posible, a precio y calorías de cada desayuno.
 
-![img](../../assets/clase8/ejercicio.png)
+![img](../../assets/clase11/ejercicio.png)
