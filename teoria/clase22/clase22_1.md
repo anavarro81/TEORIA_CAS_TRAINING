@@ -326,4 +326,4 @@ console.log(`Obtenemos los valores en un array ${values}`);
 
 ```
 
-![img](../../assets/clase14/storage.PNG)
+![img](../../assets/clase22/storage.PNG)

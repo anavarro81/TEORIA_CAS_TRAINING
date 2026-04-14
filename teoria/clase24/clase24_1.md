@@ -12,12 +12,12 @@ Cuando se haya completado todo el álbum aparecerá una gráfica de todas las ra
 Las imágenes ilustran el funcionamiento, pero la apariencia de la aplicación depende del grupo y se debe cuidar tanto como el funcionamiento; además se deben usar conocimientos de Flexbox y Grid en la medida de las posibilidades del diseño.
 
 
-![img](../../assets/clase16/1.png)
+![img](../../assets/clase24/1.png)
 
-![img](../../assets/clase16/2.png)
+![img](../../assets/clase24/2.png)
 
-![img](../../assets/clase16/3.png)
+![img](../../assets/clase24/3.png)
 
-![img](../../assets/clase16/4.jpg)
+![img](../../assets/clase24/4.jpg)
 
 [CODIGO_SOLUCION](../../assets/perros/)
