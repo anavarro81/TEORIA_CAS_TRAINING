@@ -134,10 +134,8 @@
 | [Clase_25_1](./teoria/clase25/clase25_1.md)    | Quiz de Halloween           |
 | [Clase_25_2](./teoria/clase25/clase25_2.md)    | Firebase |
 | [Clase_25_2](./teoria/clase25/clase25_3.md)    | HTTP para Firebase |
-| [Clase_26_1](./teoria/clase26/clase26_1.md)    | race y all Promesas            |
-| [Clase_26_2](./teoria/clase26/clase26_2.md)    | Async / Await |
-| [Clase_26_3](./teoria/clase26/clase26_3.md)    | Import y export            |
-| [Clase_26_4](./teoria/clase26/clase26_4.md)    | Ejercicio Firebase        |
+| [Clase_26_1](./teoria/clase26/clase26_3.md)    | Import y export            |
+| [Clase_26_2](./teoria/clase26/clase26_4.md)    | Ejercicio Firebase        |
 
 
 ## CSS

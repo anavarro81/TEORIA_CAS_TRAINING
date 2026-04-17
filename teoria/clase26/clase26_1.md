@@ -1,80 +1,132 @@
-# race y all Promesas
+# Import y export en JavaScript 
 
-- **.race(): Método que permite realizar una "carrera de promesas"**
+## Librería, Biblioteca o Módulo
 
-```javascript   
+Es posible que tengamos la necesidad de crear ficheros de JS con funciones, clases o incluso objetos que usemos con frecuencia para cuestiones específicas. Esta es la idea de librería (biblioteca o módulo) 
 
-    let p1 = new Promise(function(resolve, reject) {
-        setTimeout(resolve, 400, "Promesa 1");
-    });
-    let p2 = new Promise(function(resolve, reject) {
-        setTimeout(resolve, 200, "Promesa 2");
-    });
+Vamos a ver las herramientas que nos proporciona JavasScript a nivel de Front para realizar estas tareas: 
 
-    Promise.race([p1, p2]).then(function(value) {
-      console.log(value); // "segunda" - Promesa 2 más rápida
-    });
+## Import 
 
-```
-- **.all(): Método que permite evaluar un conjunto de promesas a la vez**
+Se usa para incluír dentro de un script en JavaScript una clase, función, variable, constante...etc
 
-```javascript
+Vamos algunos ejemplos y su significado
 
-    let error = false
-
-    let p1 = new Promise(function(resolve, reject) {
-      console.log("Promesa 1 - Iniciada");
-      setTimeout(resolve, 1100, "Promesa 1 - Terminada");
-    });
-    let p2 = new Promise(function(resolve, reject) {
-      console.log("Promesa 2 - Iniciada");
-      setTimeout(resolve, 1800, "Promesa 2 - Terminada");
-    });
-    let p3 = new Promise(function(resolve, reject) {
-      if(error){
-        reject("modo error Activado");
-      } else {
-        console.log("Promesa 3 - Iniciada");
-        setTimeout(resolve, 2900, "Promesa 3 - Terminada");
-      }
-
-    });
-    let p4 = new Promise(function(resolve, reject) {
-      console.log("Promesa 4 - Iniciada");
-      setTimeout(resolve, 5100, "Promesa 4 - Terminada");
-    });
-
-    Promise.all([p1, p2, p3, p4]).then(function(value) {
-      console.info("Promise.all -> TODAS las promesas terminadas", value)
-    }, function(reason) {
-      console.log("Ups...hubo algún error!", reason)
-    });
+```js
+import defaultExport from "module-name"; //Elemento por defecto
+import * as name from "module-name"; //Todo el módulo 
+import { export } from "module-name"; //Un elemento concreto
+import { export as alias } from "module-name"; //Un elemento con un alias
+import { export1 , export2 } from "module-name"; //Varios elementos 
+import "module-name"; //Importa y ejecuta el módulo completo
 
 ```
-## Ejercicios
-1. Quiero un perrito, pero no se qué raza escoger, ¿me ayudas?
 
-En este ejercicio utilizaremos la API de https://dog.ceo/dog-api/. Leyendo su documentación, deberás hacer lo siguiente: 
+Hay que tener en cuenta que **import** trabaja en conjunto con **export**, si no hemos exportado los elementos, no podremos importarlos.
 
-- Imprimir por consola la lista de razas de todos los perros. 
-- Imprimir por consola una imagen random de una raza. 
-- Imprimir por consola todas las imágenes de una raza concreta. 
+Más información: [import](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/import)
 
-¿Y si ahora te pidieramos que podamos poner otra raza en la url para que nos busque otras imágenes? Adapta las urls que ya tenías para que puedas pasarle argumentos.  
+## export 
 
-Recuerda que para estos ejercicios deberás utilizar fetch. Al haber conseguido que se imprima por consola, el siguiente paso será que se muestren en pantalla con las herramientas que nos ofrece el arbol DOM. 
+Es la palabra reservada que indica que un elemento (clase, función, variable, constante...etc) es importable desde el exterior.
 
-2. Dada una lista de usuarios de github guardada en una array, utiliza 'https://api.github.com/users/${name}' para obtener el nombre de cada usuario.
+Existen dos tipos diferentes de exportación , nombrada y por defecto. Se pueden tener varias exportaciones nombradas por módulo pero sólo una exportación por defecto.
 
-- Objetivo: Usar Promise.all()
-- Recordatorio: Una llamada a fetch() devuelve un objeto promesa.
-- Pregunta. ¿cuántas promesas tendremos?
+Veamos algunos ejemplos y su significado: 
 
-Hasta que no se resuelvan todas las promesas desencadenadas por cada fetch(), no se cargarán los datos.
+```js
+export { myFunction }; //Por nombre: La función debe estar previamente implementada
+export const foo = Math.sqrt(2); //Constante
+export default function() {}; //Función por defecto 
+export default Class {}; //Clase por defecto
 
-Pasos: 
-- Mapear el array y hacer un fetch() para cada usuario. Esto nos de vuelve un array lleno de promesas.
-- Con Promise.all() harás que se tenga que resolver todo el proceso de peticiones a GitHub a la vez.
-- Cuando Promise.all() haya terminado: 
-  1. Consigue que se imprima por consola la url del repositorio de cada usuario.
-  2. Consigue que se imprima por consola el nombre de cada usuario. 
+```
+
+Ejemplo con default: 
+
+```js
+
+// en el archivo saludo.js
+var saludo = "Hola";
+export default saludo; 
+
+// en el archivo script.js. Podemos usar otro nombre por ser la exportación por defecto.
+
+import saludar from './saludo.js' 
+console.log(saludar); // Hola
+
+```
+
+Importar y exportar por defecto
+
+```js
+
+import mod from 'mod';
+
+export default mod;
+
+```
+
+Más ejemplos: 
+
+- export 
+
+```js
+// module "my-module.js"
+function cube(x) {
+  return x * x * x;
+}
+const foo = Math.PI + Math.SQRT2;
+var graph = {
+    options:{
+        color:'white',
+        thickness:'2px'
+    },
+    draw: function(){
+        console.log('From graph draw function');
+    }
+}
+export { cube, foo, graph };
+
+```
+- import
+
+```js
+
+//You should use this script in html with the type module ,
+//eg ''<script type="module" src="demo.js"></script>",
+//open the page in a httpserver,otherwise there will be a CORS policy error.
+//script demo.js
+
+import { cube, foo, graph } from 'my-module';
+graph.options = {
+    color:'blue',
+    thickness:'3px'
+};
+graph.draw();
+console.log(cube(3)); // 27
+console.log(foo);    // 4.555806215962888
+
+```
+
+Por defecto: 
+
+- export 
+```js
+// module "my-module.js"
+export default function cube(x) {
+  return x * x * x;
+}
+```
+- import
+
+```js
+import cube from 'my-module';
+console.log(cube(3)); // 27
+
+```
+
+Más información: [export](https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/export)
+
+
+
