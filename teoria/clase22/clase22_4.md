@@ -131,34 +131,6 @@ Esto nos permite lanzar excepciones propias, que pueden ser sentencias simples, 
     }
 
 ```
-
-```javascript 
-
-    try {
-        throw { toString: function () { return "Error creado por Davinia desde una función anónima";} };
-    } catch (e) {
-        console.log('Se ha producido una excepción: ' + e);
-    } finally {
-        console.log('El finally se ejecuta sí o sí');
-    } 
-
-```
-
-```javascript
-
-    try {
-        function f() { 
-            return "Error creado por Davinia desde una función"; 
-        };
-        throw { toString: f };
-    } catch (e) {
-        console.log('Se ha producido una excepción: ' + e);
-    } finally {
-        console.log('El finally se ejecuta sí o sí');
-    }
-
-```
-
 También se puede preguntar por la excepción producida y manejarla de manera diferente en cada caso.
 
 **Veamos un ejemplo:**
