@@ -14,9 +14,9 @@ Vamos a desarrollar una parte del Front de una aplicación para un banco:
 
 **b. Apellidos:** Todos los apellidos deben empezar por mayúsculas y el campo no admite números o símbolos, sólo letras. Se trata de un campo obligatorio.
 
-**c. Dirección:** Formato: Tipo vía/ Nombre vía, Número, Resto de Datos (piso, portal...etc), CP, Población y País (separados por ,).Se trata de un campo obligatorio.
+**c. Dirección:** Formato: Tipo vía/ Nombre vía Número, Resto de Datos (piso, portal...etc), CP, Población y País (separados por ,).Se trata de un campo obligatorio.
 
-**d. Email:** Formato correcto: dirección(puede admitir puntos y guiones bajos)@nombreDominio.RestoDominio. Se trata de un campo obligatorio.
+**d. Email:** Formato correcto: dirección@nombreDominio.RestoDominio. Se trata de un campo obligatorio.
 
 **e. Confirmar email:** Mismo formato y además debe coincidir con el rellenado anteriormente, va a servir de usuario en el login. Se trata de un campo obligatorio.
 

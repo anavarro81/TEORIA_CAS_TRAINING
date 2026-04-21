@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <h1>Formulario de Registro</h1>
+    <br>
+    <form action="">
+        <label for="nombre">Nombre</label>
+        <br>
+        <br>
+        <input type="text" id="nombre"  value="Davinia" required>
+        <br>
+        <br>
+        <label for="apellidos">Apellidos</label>
+        <br>
+        <br>
+        <input type="text" id="apellidos" value="Ramírez Pérez" required>
+        <br>
+        <br>
+        <label for="">Dirección</label>
+        <br>
+        <br>
+        <textarea placeholder="C/Alcalá 134,portal 4 escalera izquierda puerta 23,28014,Madrid,España"></textarea>
+        <br>
+        <br>
+        <label for="email">Email</label>
+        <br>
+        <br>
+        <input type="text" id="email" value="a@a.com" required>
+        <br>
+        <br>
+        <label for="email2">Confirmar Email</label>
+        <br>
+        <br>
+        <input type="text" id="email2" value="b@a.com" required>
+        <br>
+        <br>
+        <label for="">DNI</label>
+        <br>
+        <br>
+        <input type="text">
+        <br>
+        <br>
+        <label for="">Intereses</label>
+        <br>
+        <br>
+        <select name="" id="">
+            <option value="mercado_inmobiliario">Mercado inmobiliario</option>
+            <option value="bolsa">Bolsa</option>
+            <option value="bienes_estatales">Bienes estatales</option>
+        </select>
+        <br>
+        <br>
+        <label for="">Contraseña</label>
+        <br>
+        <br>
+        <input type="password" name="" id="">
+        <br>
+        <br>
+        <button type="button" onclick="registrar();">Registrar</button>
+    </form>
+    <div id="resultados">
+
+    </div>
+</body>
+
+</html>
