@@ -6,16 +6,12 @@
 npm create vite@latest mi-app -- --template react
 ```
 
----
-
 ## 2. Instala dependencias
 
 ```bash
 cd mi-app
 npm install
 ```
-
----
 
 ## 3. Arranca el servidor
 
@@ -24,8 +20,6 @@ npm run dev
 ```
 
 Abre el navegador en `http://localhost:5173`.
-
----
 
 ## 4. Hola Mundo
 
