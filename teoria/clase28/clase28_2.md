@@ -6,11 +6,10 @@
 npm create vite@latest mi-app -- --template react
 ```
 
-## 2. Instala dependencias
+## 2. Cambia a la carpeta del proyecto
 
 ```bash
 cd mi-app
-npm install
 ```
 
 ## 3. Arranca el servidor
