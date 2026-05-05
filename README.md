@@ -143,3 +143,4 @@
 | ------------------------------------------- | ----------------------- |
 | [Clase_28_1](./teoria/clase28/clase28_1.md) | Servidor básico en Node |
 | [Clase_28_2](./teoria/clase28/clase28_2.md) | Hola Mundo React        |
+| [Clase_29_1](./teoria/clase29/clase29_1.md) | Introducción a componentes |
