@@ -24,6 +24,7 @@ const random = function (){
     .then(datos => datos.json())
     .then(perro => crearImg(perro))
 }
+
 //<div class="casilla" id="raza"><img src="imagen1.jpg" 
 //alt="Imagen 1"></div>
 function pasarARegilla(perro){
