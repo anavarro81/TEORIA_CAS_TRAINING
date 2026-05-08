@@ -146,3 +146,6 @@
 | [Clase_29_1](./teoria/clase29/clase29_1.md) | Introducción a componentes |
 | [Clase_30_1](./teoria/clase30/clase30_1.md) | React |
 | [Clase_30_2](./teoria/clase30/clase30_2.md) | props       |
+| [Clase_31_1](./teoria/clase31/clase31_1.md) | Ejemplos de renderizado condicional |
+| [Clase_31_2](./teoria/clase31/clase31_2.md) | Ejemplo aplicar estilos y className       |
+| [Clase_31_3](./teoria/clase31/clase31_3.md) | Intorducción a los hooks (useState)      |
