@@ -2,6 +2,8 @@
 
 [CLASSROOM](https://classroom.google.com/c/ODQxMjgwMTI3NjYy?cjc=n2gph6oh)
 
+[JIRA](https://daviniadelarosa.atlassian.net?continue=https%3A%2F%2Fdaviniadelarosa.atlassian.net%2Fwelcome%2Fsoftware&atlOrigin=eyJpIjoiYjZjMmU2ZjYyYTJiNGM4ZDg2YjE2MzY5NzI4NzkyZmYiLCJwIjoiaiJ9)
+
 # Teoría y Recursos
 
 ## HTML
