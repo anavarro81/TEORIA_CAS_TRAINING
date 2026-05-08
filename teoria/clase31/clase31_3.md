@@ -30,7 +30,7 @@ const [state, setState] = useState(initialState);
 
 ```js
 import {useState} from 'react';
-function MyButton() {
+export default function MyButton() {
   const [count, setCount] = useState(0);
 
   function handleClick() {
