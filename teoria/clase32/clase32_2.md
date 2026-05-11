@@ -52,7 +52,7 @@ Cuando tienes muchos logs que pertenecen a un mismo proceso, puedes agruparlos p
 ```js
 console.group("Procesando usuario");
   console.log("Nombre:", usuarios[0].nombre);
-  console.log("Edad:", usuario[0].edad);
+  console.log("Edad:", usuarios[0].edad);
   console.warn("No se ha almacenado el email");
 console.groupEnd();
 ```
