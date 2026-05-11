@@ -14,7 +14,7 @@ Puedes abrirlo de tres formas:
 - **`Ctrl+Shift+M`** (`Cmd+Shift+M` en Mac)
 - Haciendo click en el **icono de la barra de estado inferior** — el que muestra el número de errores (✗) y warnings (⚠)
 
-![problems-panel](../../assets/clase27/problems-panel.PNG)
+![problems-panel](../../assets/clase27/problems-panel.png)
 
 ---
 
@@ -34,7 +34,7 @@ console.log(saludo.toUppercase())  // ✗ toUppercase no existe, es toUpperCase
 const nombre = "Ana"  // ⚠ 'nombre' is assigned a value but never used
 ```
 
-![problems-errors](../../assets/clase32/problems-errors.PNG)
+![problems-errors](../../assets/clase32/problems-errors.png)
 
 ---
 
@@ -92,7 +92,7 @@ VS Code creará automáticamente `.vscode/launch.json` en tu proyecto. Para un p
 
 > Si usas un servidor local como Live Server, cambia `"file"` por `"url": "http://127.0.0.1:5500"` y añade `"webRoot": "${workspaceFolder}"`.
 
-![vscode-launch](../../assets/clase32/vscode-launch.PNG)
+![vscode-launch](../../assets/clase32/vscode-launch.png)
 
 ---
 
@@ -106,7 +106,7 @@ Haz click en el **margen izquierdo** del editor, a la izquierda del número de l
 
 Pulsa **F5** (o el botón ▶ verde en el panel Run and Debug). VS Code abre Chrome y cuando la ejecución llega a tu breakpoint, se detiene — pero el foco vuelve a VS Code, donde puedes ver las variables, el call stack y avanzar paso a paso exactamente igual que en Chrome.
 
-![vscode-debug-active](../../assets/clase32/vscode-debug-active.PNG)
+![vscode-debug-active](../../assets/clase32/vscode-debug-active.png)
 
 ---
 
