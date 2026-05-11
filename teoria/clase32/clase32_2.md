@@ -38,7 +38,7 @@ console.table(usuarios);
 Chrome renderiza esto como una tabla con columnas, mucho más legible que un array colapsado. Incluso puedes pasar un segundo argumento para mostrar solo ciertas columnas:
 
 ```js
-console.table(usuarios, ["nombre", "rol"]);
+console.table(usuarios, ["nombre"]);
 ```
 
 ![console-table2](../../assets/clase32/console-table_2.png)
