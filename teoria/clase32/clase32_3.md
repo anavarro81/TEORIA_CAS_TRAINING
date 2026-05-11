@@ -34,7 +34,6 @@ console.log(saludo.toUppercase())  // ✗ toUppercase no existe, es toUpperCase
 const nombre = "Ana"  // ⚠ 'nombre' is assigned a value but never used
 ```
 
-![problems-errors](../../assets/clase32/problems-errors.png)
 
 ---
 
