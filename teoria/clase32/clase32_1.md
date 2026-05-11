@@ -1,4 +1,4 @@
-# Depuración en el Chrome
+# Depuración en Chrome 1
 
 ### Debugging en el navegador
 
@@ -15,13 +15,13 @@ Abrimos esta página para ver el ejemplo: [página de ejemplo](https://es.javasc
 - Selecciona el panel sources/recursos.
 - Esto es lo que debería ver si lo está haciendo por primera vez:
 
-![debug1](../../assets/clase27/debug1.PNG)
+![debug1](../../assets/clase32/debug1.PNG)
 
 El botón botón de activación (toggle button)  abre la pestaña con los archivos.
 
 Hagamos click allí y seleccionemos **index.html** y luego el **hello.js** que tengamos en el árbol de archivos. Esto es lo que se debería ver: 
 
-![debug2](../../assets/clase27/debug2.PNG)
+![debug2](../../assets/clase32/debug2.PNG)
 
 **Podemos ver tres zonas:**
 
@@ -37,7 +37,7 @@ Ahora puedes hacer click en el mismo botón de activación  otra vez para escond
 
 Si presionamos Esc, la consola se abrirá debajo. Podemos escribir los comandos y presionar Enter para ejecutar. Después de que se ejecuta una sentencia, el resultado se muestra debajo. Por ejemplo, aquí 1+2 da el resultado 3, mientras que la llamada a función hello("debugger") no devuelve nada, entonces el resultado es undefined:
 
-![debug3](../../assets/clase27/debug3.PNG)
+![debug3](../../assets/clase32/debug3.PNG)
 
 #### Breakpoints (puntos de interrupción)
 
@@ -47,7 +47,7 @@ Examinemos qué pasa con el código de la [página de ejemplo](https://es.javasc
 
 Debería verse así (en donde está azul es donde deberías hacer click):
 
-![debug4](../../assets/clase27/debug4.PNG)
+![debug4](../../assets/clase32/debug4.PNG)
 
 Un **breakpoint** es un punto de código donde el debugger pausará automáticamente la ejecución de JavaScript.
 
@@ -86,7 +86,7 @@ En nuestro ejemplo, hello() se llama durante la carga de la página, entonces la
 
 Como el breakpoint está definido, la ejecución se detiene en la línea 4:
 
-![debug5](../../assets/clase27/debug5.PNG)
+![debug5](../../assets/clase32/debug5.PNG)
 
 
 Por favor abre el desplegable de información de la derecha (etiquetado con flechas). Este nos permite examinar el estado del código actual:
@@ -115,22 +115,22 @@ Ahora es tiempo de *trazar*el script.
 
 Hay botones para esto en le panel superior derecho. Revisémoslos.
 
-<img src="../../assets/clase27/debug6.PNG" width="3%"> **– “Reanudar”: continúa la ejecución, hotkey F8.**
+<img src="../../assets/clase32/debug6.PNG" width="3%"> **– “Reanudar”: continúa la ejecución, hotkey F8.**
 Reanuda la ejecución. Si no hay breakpoints adicionales, entonces la ejecución continúa y el debugger pierde el control.
 
 Esto es lo que podemos ver al hacer click:
 
-![debug7](../../assets/clase27/debug7.PNG)
+![debug7](../../assets/clase32/debug7.PNG)
 
 La ejecución continuó, alcanzando el siguiente breakpoint dentro de ```say()``` y pausándose allí. Revisa el “Call stack” a la derecha. Ha incrementado su valor en una llamada. Ahora estamos dentro de ```say()```.
 
-<img src="../../assets/clase27/debug8.PNG" width="3%"> **– “Siguiente paso”: ejecuta el siguiente comando, hotkey F9.**
+<img src="../../assets/clase32/debug8.PNG" width="3%"> **– “Siguiente paso”: ejecuta el siguiente comando, hotkey F9.**
 
 Ejecuta la siguiente sentencia. Si la cliqueamos ahora, se mostrara ```alert```.
 
 Otro clic volverá a ejecutar otro comando, y así uno por uno, a través de todo el script.
 
-<img src="../../assets/clase27/debug9.PNG" width="3%"> **– “saltar paso”: corre al comando siguiente, pero no te metas en la función, hotkey F10.**
+<img src="../../assets/clase32/debug9.PNG" width="3%"> **– “saltar paso”: corre al comando siguiente, pero no te metas en la función, hotkey F10.**
 
 Similar a “siguiente paso” pero se comporta diferente si la siguiente sentencia es un llamado a función. Esto es: no una nativa como alert, sino una función nuestra.
 
@@ -140,19 +140,19 @@ La ejecución entonces se pausa inmediatamente despues de esa función.
 
 Es útil si no estamos interesados en ver lo que pasa dentro de la función llamada.
 
-<img src="../../assets/clase27/debug10.PNG" width="3%"> **– siguiente paso, hotkey F11.**
+<img src="../../assets/clase32/debug10.PNG" width="3%"> **– siguiente paso, hotkey F11.**
 
 Similar a “siguiente” pero se comporta diferente en las llamadas asincrónicas. Si apenas comienzas en javaScript, puedes ignorar esto por ahora pues no tenemos llamados asincrónicos aún.
 
 Para el futuro, simplemente recuerda que “Siguiente” ignora las acciones asincrónicas tales como ```setTimeout``` (llamada a función programada), que se ejecutan después. The “Siguiente dentro” va al interior de su código, esperando por él si es necesario. Puedes ver el [DevTools manual](https://developer.chrome.com/blog/new-in-devtools-65/#async) para más detalles.
 
-<img src="../../assets/clase27/debug11.PNG" width="3%"> **– “Step out”: continuar la ejecución hasta el final de la función actual, hotkey Shift+F11.**
+<img src="../../assets/clase32/debug11.PNG" width="3%"> **– “Step out”: continuar la ejecución hasta el final de la función actual, hotkey Shift+F11.**
 
 La ejecución se detendrá en la última línea de la función actual. Esto es útil cuando accidentalmente entramos en una llamada anidada usando  que no nos interesa, y queremos continuar hasta el final tan rápido como se pueda.
 
-<img src="../../assets/clase27/debug12.PNG" width="3%"> **– activar/desactivar todos los breakpoints.**
+<img src="../../assets/clase32/debug12.PNG" width="3%"> **– activar/desactivar todos los breakpoints.**
 Este botón no mueve la ejecución. Solo prende y apaga los breakpoints.
 
-<img src="../../assets/clase27/debug13.PNG" width="3%"> **– activar/desactivar pausa automática en caso de error.**
+<img src="../../assets/clase32/debug13.PNG" width="3%"> **– activar/desactivar pausa automática en caso de error.**
 
 Cuando está activo y la consola de developers tools esta abierta, un error de script automáticamente pausa la ejecución. Entonces podemos analizar las variables para ver qué está mal. Y si nuestro script muere por un error, podemos abrir el debugger, activar esta opción y recargar la página para ver dónde muere y cuál es el contexto en ese momento.
