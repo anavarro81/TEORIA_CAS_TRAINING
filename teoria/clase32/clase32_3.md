@@ -14,7 +14,7 @@ Puedes abrirlo de tres formas:
 - **`Ctrl+Shift+M`** (`Cmd+Shift+M` en Mac)
 - Haciendo click en el **icono de la barra de estado inferior** — el que muestra el número de errores (✗) y warnings (⚠)
 
-![problems-panel](../../assets/clase27/problems-panel.png)
+![problems-panel](../../assets/clase32/problems-panel.png)
 
 ---
 
