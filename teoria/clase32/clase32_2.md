@@ -33,7 +33,7 @@ const usuarios = [
 ];
 console.table(usuarios);
 ```
-![console-table](../../assets/clase32/console-table.PNG)
+![console-table](../../assets/clase32/console-table.png)
 
 Chrome renderiza esto como una tabla con columnas, mucho más legible que un array colapsado. Incluso puedes pasar un segundo argumento para mostrar solo ciertas columnas:
 
@@ -41,7 +41,7 @@ Chrome renderiza esto como una tabla con columnas, mucho más legible que un arr
 console.table(usuarios, ["nombre", "rol"]);
 ```
 
-![console-table2](../../assets/clase32/console-table_2.PNG)
+![console-table2](../../assets/clase32/console-table_2.png)
 
 ---
 
@@ -59,7 +59,7 @@ console.groupEnd();
 
 Aparece como un bloque plegable en la consola. `console.groupCollapsed()` hace lo mismo pero empieza colapsado.
 
-![console-group](../../assets/clase32/console-group.PNG)
+![console-group](../../assets/clase32/console-group.png)
 
 ---
 
@@ -78,7 +78,7 @@ console.timeEnd("carga de datos");
 
 La etiqueta entre comillas es el identificador: `time()` arranca el cronómetro y `timeEnd()` lo para e imprime el resultado. Puedes tener varios corriendo a la vez con etiquetas distintas.
 
-![console-time](../../assets/clase32/console-time.PNG)
+![console-time](../../assets/clase32/console-time.png)
 
 ---
 
@@ -94,7 +94,7 @@ console.assert(edad >= 18, "El usuario es menor de edad:", edad);
 
 Si la condición se cumple, no imprime nada. Muy útil para verificar suposiciones sin llenar la consola de logs innecesarios.
 
-![console-assert](../../assets/clase32/console-assert.PNG)
+![console-assert](../../assets/clase32/console-assert.png)
 
 
 ---
@@ -136,10 +136,10 @@ La forma más rápida de llegar a un elemento concreto es hacer **click derecho 
 
 También puedes usar el **icono de cursor** en la esquina superior izquierda de las DevTools (o `Ctrl+Shift+C` / `Cmd+Shift+C`) para activar el modo de selección: mueve el ratón por la página y Chrome irá resaltando los elementos mientras navegas hasta el que quieras.
 
-![elements-inspect](../../assets/clase32/elements-inspect.PNG)
+![elements-inspect](../../assets/clase32/elements-inspect.png)
 
 
-![elements-inspect2](../../assets/clase32/elements-inspect_2.PNG)
+![elements-inspect2](../../assets/clase32/elements-inspect_2.png)
 
 ---
 
@@ -176,7 +176,7 @@ Cosas que puedes hacer aquí:
 - **Añadir una propiedad nueva** haciendo click en el espacio vacío dentro de cualquier bloque de reglas — útil para probar valores sin ir al editor.
 - El bloque `element.style` en la parte superior es para añadir estilos inline directamente desde el panel.
 
-![elements-styles](../../assets/clase32/elements-styles.PNG)
+![elements-styles](../../assets/clase32/elements-styles.png)
 
 ---
 
@@ -198,7 +198,7 @@ font-size: 1.2rem;
 font-size: 19.2px;
 ```
 
-![elements-computed](../../assets/clase32/elements-computed.PNG)
+![elements-computed](../../assets/clase32/elements-computed.png)
 
 ---
 
@@ -234,7 +234,7 @@ Al ejecutar esto, aparecerá una nueva fila en el panel Network. Haz click sobre
 
 > Cuando en React veas que tus datos no llegan, el panel Network es el primer sitio donde mirar: si la petición ni aparece, el problema está en tu código; si aparece en rojo, el problema está en la API o en la URL.
 
-![network-panel](../../assets/clase32/network-panel.PNG)
+![network-panel](../../assets/clase32/network-panel.png)
 
 ---
 
