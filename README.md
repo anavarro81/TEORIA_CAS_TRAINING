@@ -157,4 +157,4 @@
 | ------------------------------------------- | ----------------------- |
 | [Clase_32_1](./teoria/clase32/clase32_1.md) | Chrome 1 |
 | [Clase_32_2](./teoria/clase32/clase32_2.md) | Chrome 2 |
-| [Clase_32_3](./teoria/clase32/clase32_3.md) | VS Code       |
+| [Clase_32_3](./teoria/clase32/clase32_3.md) | VS Code  |

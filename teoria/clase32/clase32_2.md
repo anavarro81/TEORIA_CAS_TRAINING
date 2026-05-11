@@ -176,7 +176,7 @@ Cosas que puedes hacer aquí:
 - **Añadir una propiedad nueva** haciendo click en el espacio vacío dentro de cualquier bloque de reglas — útil para probar valores sin ir al editor.
 - El bloque `element.style` en la parte superior es para añadir estilos inline directamente desde el panel.
 
-![elements-styles](../../assets/clase27/elements-styles.PNG)
+![elements-styles](../../assets/clase32/elements-styles.PNG)
 
 ---
 
@@ -198,7 +198,7 @@ font-size: 1.2rem;
 font-size: 19.2px;
 ```
 
-![elements-computed](../../assets/clase27/elements-computed.PNG)
+![elements-computed](../../assets/clase32/elements-computed.PNG)
 
 ---
 
@@ -234,7 +234,7 @@ Al ejecutar esto, aparecerá una nueva fila en el panel Network. Haz click sobre
 
 > Cuando en React veas que tus datos no llegan, el panel Network es el primer sitio donde mirar: si la petición ni aparece, el problema está en tu código; si aparece en rojo, el problema está en la API o en la URL.
 
-![network-panel](../../assets/clase27/network-panel.PNG)
+![network-panel](../../assets/clase32/network-panel.PNG)
 
 ---
 
