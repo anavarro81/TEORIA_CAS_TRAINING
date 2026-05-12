@@ -1,4 +1,4 @@
-# Subir proyecto React + Vite a GitHub (Windows, sin GitHub CLI)
+# Subir proyecto React + Vite a GitHub
 
 ## Pasos
 
