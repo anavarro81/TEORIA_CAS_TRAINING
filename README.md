@@ -165,3 +165,10 @@
 | ------------------------------------------- | ----------------------- |
 | [Clase_33_1](./teoria/clase33/clase33_1.md) | Subir React a GitHub |
 | [Clase_33_2](./teoria/clase33/clase33_2.md) | useEffect |
+
+## Depuración
+| Teoría                                      | Contenido               |
+| ------------------------------------------- | ----------------------- |
+| [Clase_33_3](./teoria/clase33/clase33_3.md) | VS Code 2 React |
+| [Clase_33_4](./teoria/clase33/clase33_4.md) | React DevTools |
+| [Clase_33_5](./teoria/clase33/clase33_5.md) | Flujo integrado de debug |
