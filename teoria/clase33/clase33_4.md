@@ -87,7 +87,7 @@ hooks
 
 Cada vez que pulses un botón, el valor se actualiza en el panel al instante.
 
-![react-devtools-state](../../assets/clase33/react-devtools-state.PNG)
+![react-devtools-state](../../assets/clase33/react-devtools-state.png)
 
 ---
 
@@ -97,7 +97,7 @@ Puedes hacer **doble click sobre cualquier valor** en el panel y editarlo direct
 
 Esto es especialmente útil para probar estados difíciles de reproducir manualmente.
 
-![react-devtools-edit](../../assets/clase33/react-devtools-edit.PNG)
+![react-devtools-edit](../../assets/clase33/react-devtools-edit.png)
 
 ---
 
