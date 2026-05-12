@@ -36,3 +36,15 @@ git remote -v
 git branch -M main
 git push -u origin main
 ```
+
+## Modificadores de git branch y git push
+
+### `git branch -M main`
+
+- `-M` → Renombra la rama actual a `main` forzando el cambio, aunque ya exista una rama con ese nombre.
+
+### `git push -u origin main`
+
+- `-u` → (`--set-upstream`) Vincula la rama local con la rama remota. Solo es necesario la primera vez; a partir de ahí con `git push` es suficiente, ya sabe a dónde subir.
+- `origin` → Nombre del repositorio remoto.
+- `main` → Rama que se sube.
