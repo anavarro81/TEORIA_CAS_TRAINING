@@ -177,3 +177,4 @@
 | Teoría                                      | Contenido               |
 | ------------------------------------------- | ----------------------- |
 | [Clase_34_1](./teoria/clase34/clase34_1.md) | Enrutado |
+| [Clase_34_2](./teoria/clase34/clase34_2.md) | Ejemplo PokeApi |
