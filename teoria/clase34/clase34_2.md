@@ -1,41 +1,53 @@
-# Componente PokeApi
+# race y all Promesas
 
-```js
-import { useState, useEffect } from "react";
+- **.race(): Método que permite realizar una "carrera de promesas"**
 
-export default function RandomPokemons() {
-  const [pokemons, setPokemons] = useState([]);
-  const [loading, setLoading] = useState(true);
+```javascript   
 
-  useEffect(() => {
-    const fetchPokemons = async () => {
-      const ids = Array.from({ length: 10 }, () => Math.floor(Math.random() * 151) + 1);
+    let p1 = new Promise(function(resolve, reject) {
+        setTimeout(resolve, 400, "Promesa 1");
+    });
+    let p2 = new Promise(function(resolve, reject) {
+        setTimeout(resolve, 200, "Promesa 2");
+    });
 
-      const results = await Promise.all(
-        ids.map((id) => fetch(`https://pokeapi.co/api/v2/pokemon/${id}`).then((r) => r.json()))
-      );
+    Promise.race([p1, p2]).then(function(value) {
+      console.log(value); // "segunda" - Promesa 2 más rápida
+    });
 
-      setPokemons(results);
-      setLoading(false);
-    };
+```
+- **.all(): Método que permite evaluar un conjunto de promesas a la vez**
 
-    fetchPokemons();
-  }, []);
+```javascript
 
-  if (loading) return <p>Cargando...</p>;
+    let error = false
 
-  return (
-    <div>
-      <h2>10 Pokémon Aleatorios</h2>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: "1rem" }}>
-        {pokemons.map((pokemon) => (
-          <div key={pokemon.id} style={{ textAlign: "center" }}>
-            <img src={pokemon.sprites.front_default} alt={pokemon.name} />
-            <p>{pokemon.name}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
+    let p1 = new Promise(function(resolve, reject) {
+      console.log("Promesa 1 - Iniciada");
+      setTimeout(resolve, 1100, "Promesa 1 - Terminada");
+    });
+    let p2 = new Promise(function(resolve, reject) {
+      console.log("Promesa 2 - Iniciada");
+      setTimeout(resolve, 1800, "Promesa 2 - Terminada");
+    });
+    let p3 = new Promise(function(resolve, reject) {
+      if(error){
+        reject("modo error Activado");
+      } else {
+        console.log("Promesa 3 - Iniciada");
+        setTimeout(resolve, 2900, "Promesa 3 - Terminada");
+      }
+
+    });
+    let p4 = new Promise(function(resolve, reject) {
+      console.log("Promesa 4 - Iniciada");
+      setTimeout(resolve, 5100, "Promesa 4 - Terminada");
+    });
+
+    Promise.all([p1, p2, p3, p4]).then(function(value) {
+      console.info("Promise.all -> TODAS las promesas terminadas", value)
+    }, function(reason) {
+      console.log("Ups...hubo algún error!", reason)
+    });
+
 ```
