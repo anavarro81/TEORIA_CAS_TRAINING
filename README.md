@@ -137,7 +137,6 @@
 | ------------------------------------------- | --------------------------- |
 | [Clase_27_1](./teoria/clase27/clase27_1.md) | Naming clases CSS: BEM      |
 | [Clase_27_2](./teoria/clase27/clase27_2.md) | Naming clases CSS: SUIT CSS |
-| [Clase_27_3](./teoria/clase27/clase27_3.md) | Depuración en el Chrome     |
 
 ## REACT
 
@@ -172,3 +171,9 @@
 | [Clase_33_3](./teoria/clase33/clase33_3.md) | VS Code 2 React |
 | [Clase_33_4](./teoria/clase33/clase33_4.md) | React DevTools |
 | [Clase_33_5](./teoria/clase33/clase33_5.md) | Flujo integrado de debug |
+
+## REACT
+
+| Teoría                                      | Contenido               |
+| ------------------------------------------- | ----------------------- |
+| [Clase_34_1](./teoria/clase34/clase34_1.md) | Enrutado |
