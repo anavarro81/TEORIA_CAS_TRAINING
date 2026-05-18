@@ -180,6 +180,8 @@
 | [Clase_34_2](./teoria/clase34/clase34_2.md) | JS: race y all Promesas |
 | [Clase_34_3](./teoria/clase34/clase34_3.md) | JS: geolocalización |
 | [Clase_34_4](./teoria/clase34/clase34_4.md) | Ejemplo PokeApi |
+| [Clase_35_1](./teoria/clase35/clase35_1.md) | Ejemplos API Context |
+| [Clase_35_2](./teoria/clase35/clase35_2.md) | Bonus: Introducción a Redux |
 
 
 
