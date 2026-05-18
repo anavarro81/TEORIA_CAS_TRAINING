@@ -185,3 +185,11 @@
 
 
 
+## DevOps
+
+| Teoría                                      | Contenido               |
+| ------------------------------------------- | ----------------------- |
+| [Clase_35_3](./teoria/clase35/clase35_3.md) | Simulación de DNS local |
+
+
+
