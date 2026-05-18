@@ -191,6 +191,7 @@
 | ------------------------------------------- | ----------------------- |
 | [Clase_36_1](./teoria/clase36/clase36_1.md) | Simulación de DNS local |
 | [Clase_36_2](./teoria/clase36/clase36_2.md) | React en Netlify|
+| [Clase_36_3](./teoria/clase36/clase36_3.md) | Docker|
 
 
 
