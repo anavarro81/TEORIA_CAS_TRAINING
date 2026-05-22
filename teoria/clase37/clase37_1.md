@@ -4,7 +4,7 @@
 
 ## Guía de estilos común
 
-Todos los componentes deben usar estas variables. Están definidas en `src/index.css` y las crea el profesor antes de empezar.
+Todos los componentes deben usar estas variables.
 
 ### Colores
 ```css
