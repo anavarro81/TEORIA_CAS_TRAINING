@@ -193,5 +193,9 @@
 | [Clase_36_2](./teoria/clase36/clase36_2.md) | React en Netlify|
 | [Clase_36_3](./teoria/clase36/clase36_3.md) | Docker|
 
+## REACT
 
+| Teoría                                      | Contenido               |
+| ------------------------------------------- | ----------------------- |
+| [Clase_37_1](./teoria/clase37/clase37_1.md) | Ejercicio conjunto Jira |
 
