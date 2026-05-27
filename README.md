@@ -199,3 +199,17 @@
 | ------------------------------------------- | ----------------------- |
 | [Clase_37_1](./teoria/clase37/clase37_1.md) | Ejercicio conjunto Jira |
 
+## Bonus
+
+| Teoría                                      | Contenido               |
+| ------------------------------------------- | ----------------------- |
+| [Clase_38_1](./teoria/clase38/clase38_1.md) | Cambio de contraseña con JWT |
+| [Clase_38_2](./teoria/clase38/clase38_2.md) | Arrancar app super héroes con simulación de login|
+| [Clase_38_3](./teoria/clase38/clase38_3.md) | Dos ejemplos de API Rest con Spring |
+
+
+
+
+
+
+
